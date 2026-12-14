@@ -1,6 +1,46 @@
 {
   "lessen": [
     {
+      "id": "g5-rekenen-robot-algoritme-1",
+      "titel": "De robot programmeren (les 1): wat is een algoritme?",
+      "groep": "5",
+      "vak": "Rekenen",
+      "methode": "Instruct! 2 groep 5, parkeerweek blok 3 en 4, rijke rekenles 1",
+      "onderwerp": "Algoritmes",
+      "duur": 22,
+      "edi": true,
+      "gemaakt": "2026-12-14",
+      "samenvatting": "Tekentaal, wat een algoritme is, de vier robotopdrachten en een programma uitvoeren op een 3 × 3-rooster. Daarna deel 1 van het boekje in tweetallen.",
+      "trefwoorden": [
+        "algoritme",
+        "stappenplan",
+        "robot",
+        "programmeren",
+        "richting",
+        "digitale geletterdheid"
+      ]
+    },
+    {
+      "id": "g5-rekenen-robot-algoritme-2",
+      "titel": "De robot programmeren (les 2): kiezen, aanvullen, zelf maken",
+      "groep": "5",
+      "vak": "Rekenen",
+      "methode": "Instruct! 2 groep 5, parkeerweek blok 3 en 4, rijke rekenles 1",
+      "onderwerp": "Algoritmes",
+      "duur": 22,
+      "edi": true,
+      "gemaakt": "2026-12-14",
+      "samenvatting": "Kiezen welk programma bij de vlag uitkomt, ontbrekende opdrachten aanvullen en zelf een programma maken, ook als de robot een andere kant op kijkt. Daarna deel 2 van het boekje.",
+      "trefwoorden": [
+        "algoritme",
+        "programmeren",
+        "robot",
+        "aanvullen",
+        "richting",
+        "digitale geletterdheid"
+      ]
+    },
+    {
       "id": "g56-rekenen-deelsom-splitsen-herhaling",
       "titel": "Deelsommen splitsen met sprongen (herhaling)",
       "groep": "5/6",
@@ -76,6 +116,44 @@
         "honderdtallen",
         "duizendtallen",
         "plaatsen"
+      ]
+    },
+    {
+      "id": "g6-rekenen-grootheden-combineren-1",
+      "titel": "Grootheden combineren (les 1): wat is per?",
+      "groep": "6",
+      "vak": "Rekenen",
+      "methode": "Instruct! 2 groep 6, parkeerweek blok 3 en 4, rijke rekenles 1",
+      "onderwerp": "Meten",
+      "duur": 20,
+      "edi": true,
+      "gemaakt": "2026-12-14",
+      "samenvatting": "Grootheden en eenheden, 'per' betekent 'voor elke', en zeggen welke twee grootheden er gecombineerd worden. Daarna werken de teams in het boekje.",
+      "trefwoorden": [
+        "grootheden",
+        "eenheden",
+        "per",
+        "meten",
+        "samengestelde grootheden"
+      ]
+    },
+    {
+      "id": "g6-rekenen-grootheden-combineren-2",
+      "titel": "Grootheden combineren (les 2): kosten, snelheid en km/u",
+      "groep": "6",
+      "vak": "Rekenen",
+      "methode": "Instruct! 2 groep 6, parkeerweek blok 3 en 4, rijke rekenles 1",
+      "onderwerp": "Meten",
+      "duur": 20,
+      "edi": true,
+      "gemaakt": "2026-12-14",
+      "samenvatting": "Kosten per liter en per gram, afstand en tijd als snelheid, handige eenheden en korter schrijven met km/u en m/u. Daarna deel 2 van het boekje.",
+      "trefwoorden": [
+        "grootheden",
+        "per",
+        "snelheid",
+        "km/u",
+        "samengestelde grootheden"
       ]
     },
     {

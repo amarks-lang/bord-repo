@@ -1,0 +1,651 @@
+{
+  "id": "g5-rekenen-robot-algoritme-2",
+  "titel": "De robot programmeren (les 2): kiezen, aanvullen, zelf maken",
+  "groep": "5",
+  "vak": "Rekenen",
+  "methode": "Instruct! 2 groep 5, parkeerweek blok 3 en 4, rijke rekenles 1",
+  "onderwerp": "Algoritmes",
+  "duur": 22,
+  "edi": true,
+  "gemaakt": "2026-12-14",
+  "samenvatting": "Kiezen welk programma bij de vlag uitkomt, ontbrekende opdrachten aanvullen en zelf een programma maken, ook als de robot een andere kant op kijkt. Daarna deel 2 van het boekje.",
+  "trefwoorden": [
+    "algoritme",
+    "programmeren",
+    "robot",
+    "aanvullen",
+    "richting",
+    "digitale geletterdheid"
+  ],
+  "lesdoel": "een stappenplan of algoritme uitvoeren",
+  "succescriterium": "kan kiezen en aanvullen welk programma de robot naar de vlag brengt.",
+  "lesdoelInHoek": true,
+  "paginas": [
+    {
+      "fase": "lesdoel",
+      "notitie": "Tape-veld nog op de grond? Mooi. Vandaag: kiezen, aanvullen en zelf een programma maken. Daarna deel 2 van het boekje.",
+      "blokken": [
+        {
+          "type": "doel"
+        },
+        {
+          "type": "succes"
+        },
+        {
+          "type": "afbeelding",
+          "bron": "opdrachten.svg",
+          "alt": "De vier opdrachten van de robot",
+          "hoogte": 270
+        }
+      ]
+    },
+    {
+      "fase": "voorkennis",
+      "titel": "Weet je het nog?",
+      "opdracht": "Waar eindigt de robot? Wijs het aan of teken het.",
+      "notitie": "De kinderen doen eerst elke opdracht met hun hand. Vraag ook: kan de robot achteruit? (nee)",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "breedtes": [
+            2,
+            3
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "afbeelding",
+                "bron": "leeg-start.svg",
+                "alt": "De robot linksboven",
+                "hoogte": 330
+              }
+            ],
+            [
+              {
+                "type": "afbeelding",
+                "bron": "prog-vk.svg",
+                "alt": "rijden, rechts, rijden",
+                "hoogte": 100
+              },
+              {
+                "type": "schrijfvak",
+                "lijnen": "leeg"
+              },
+              {
+                "type": "antwoord",
+                "tekst": "het **middelste** vakje"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "voordoen",
+      "titel": "Welke rij is goed?",
+      "opdracht": "Kijk en luister.",
+      "notitie": "Hardop: 'Rij A: rijden, rijden: rechtsboven. Rechts: ik kijk naar beneden. Rijden, rijden: rechtsonder. Niet op de vlag, dus fout. Rij B: rechts, rijden, rijden: linksonder. Links: voor de robot is dat ... naar rechts. Rijden: op de vlag! Rij C hoef ik niet meer te proberen.' Teken mee met de pen.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "breedtes": [
+            2,
+            2,
+            3
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "stappen",
+                "stappen": [
+                  {
+                    "tekst": "**Waar** is de vlag?"
+                  },
+                  {
+                    "tekst": "**Voer** rij A uit met je vinger."
+                  },
+                  {
+                    "tekst": "Op de vlag? **Klaar.** Niet? Probeer de volgende rij."
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "afbeelding",
+                "bron": "vd1.svg",
+                "alt": "Rooster met vlag onderaan in het midden",
+                "hoogte": 300
+              }
+            ],
+            [
+              {
+                "type": "afbeelding",
+                "bron": "vd1-A.svg",
+                "alt": "Rij A",
+                "hoogte": 75
+              },
+              {
+                "type": "afbeelding",
+                "bron": "vd1-B.svg",
+                "alt": "Rij B",
+                "hoogte": 75
+              },
+              {
+                "type": "afbeelding",
+                "bron": "vd1-C.svg",
+                "alt": "Rij C",
+                "hoogte": 75
+              },
+              {
+                "type": "antwoord",
+                "tekst": "Rij **B**"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "voordoen",
+      "titel": "Wat ontbreekt?",
+      "opdracht": "Kijk en luister.",
+      "notitie": "Hardop: 'Ik voer eerst uit wat er staat. Rechts, rijden, rijden: linksonder. Links: nu kijkt de robot naar rechts. De vlag is 2 vakjes verder. Dus nog 2 keer rijden.'",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "breedtes": [
+            2,
+            2,
+            3
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "stappen",
+                "stappen": [
+                  {
+                    "tekst": "**Voer uit** wat er al staat."
+                  },
+                  {
+                    "tekst": "**Waar** staat de robot? Welke kant **kijkt** hij op?"
+                  },
+                  {
+                    "tekst": "**Wat moet er nog** gebeuren?"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "afbeelding",
+                "bron": "vd2.svg",
+                "alt": "Rooster met vlag rechtsonder",
+                "hoogte": 300
+              }
+            ],
+            [
+              {
+                "type": "afbeelding",
+                "bron": "prog-vd2.svg",
+                "alt": "rechts, rijden, rijden, links, twee lege vakjes",
+                "hoogte": 90
+              },
+              {
+                "type": "schrijfvak",
+                "lijnen": "leeg"
+              },
+              {
+                "type": "antwoord",
+                "blokken": [
+                  {
+                    "type": "afbeelding",
+                    "bron": "vd2-ant.svg",
+                    "alt": "rijden, rijden",
+                    "hoogte": 70
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "voordoen",
+      "titel": "Zelf programmeren",
+      "opdracht": "Kijk en luister. Let op: de robot kijkt nu naar **boven**!",
+      "notitie": "Hardop: 'De robot staat linksonder en kijkt naar boven. De vlag zit één rij hoger en dan helemaal rechts. Eerst 1 vakje omhoog: rijden. Dan moet ik naar rechts: draai rechts. Nu kijkt hij naar rechts. Rijden, rijden: op de vlag.' Draai het boekje of je hoofd mee als het lastig is.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "breedtes": [
+            2,
+            2,
+            3
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "stappen",
+                "stappen": [
+                  {
+                    "tekst": "**Waar** is de vlag?"
+                  },
+                  {
+                    "tekst": "**Draai** de robot die kant op."
+                  },
+                  {
+                    "tekst": "**Rijd** en controleer elke stap."
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "afbeelding",
+                "bron": "vd3.svg",
+                "alt": "Robot linksonder kijkt naar boven, vlag in de middelste rij rechts",
+                "hoogte": 300
+              }
+            ],
+            [
+              {
+                "type": "schrijfvak",
+                "lijnen": "leeg"
+              },
+              {
+                "type": "antwoord",
+                "blokken": [
+                  {
+                    "type": "afbeelding",
+                    "bron": "prog-vd3.svg",
+                    "alt": "rijden, rechts, rijden, rijden",
+                    "hoogte": 70
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "samen",
+      "titel": "Welke rij is goed?",
+      "opdracht": "Kies A, B of C.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "breedtes": [
+            2,
+            3,
+            2
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "stappen",
+                "stappen": [
+                  {
+                    "tekst": "**Waar** is de vlag?"
+                  },
+                  {
+                    "tekst": "**Voer** rij A uit met je vinger."
+                  },
+                  {
+                    "tekst": "Op de vlag? **Klaar.** Niet? Probeer de volgende rij."
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "afbeelding",
+                "bron": "s1.svg",
+                "alt": "Vlag in de middelste rij rechts",
+                "hoogte": 260
+              },
+              {
+                "type": "afbeelding",
+                "bron": "s1-A.svg",
+                "alt": "Rij A",
+                "hoogte": 58
+              },
+              {
+                "type": "afbeelding",
+                "bron": "s1-B.svg",
+                "alt": "Rij B",
+                "hoogte": 58
+              },
+              {
+                "type": "afbeelding",
+                "bron": "s1-C.svg",
+                "alt": "Rij C",
+                "hoogte": 58
+              }
+            ],
+            [
+              {
+                "type": "keuzes",
+                "kolommen": 1,
+                "opties": [
+                  {
+                    "tekst": "A",
+                    "goed": true,
+                    "uitleg": "Goed: rechtsboven, draaien, 1 omlaag."
+                  },
+                  {
+                    "tekst": "B",
+                    "uitleg": "Komt onderaan in het midden: 2 omlaag in plaats van 1."
+                  },
+                  {
+                    "tekst": "C",
+                    "uitleg": "Komt onderaan in het midden: maar 1 keer naar rechts."
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "samen",
+      "titel": "Wat ontbreekt?",
+      "opdracht": "Teken de twee opdrachten op je wisbordje.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "breedtes": [
+            2,
+            2,
+            3
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "stappen",
+                "stappen": [
+                  {
+                    "tekst": "**Voer uit** wat er al staat."
+                  },
+                  {
+                    "tekst": "**Waar** staat de robot? Welke kant **kijkt** hij op?"
+                  },
+                  {
+                    "tekst": "**Wat moet er nog** gebeuren?"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "afbeelding",
+                "bron": "s2.svg",
+                "alt": "Vlag in de middelste rij rechts",
+                "hoogte": 300
+              }
+            ],
+            [
+              {
+                "type": "afbeelding",
+                "bron": "prog-s2.svg",
+                "alt": "rijden, rijden, twee lege vakjes",
+                "hoogte": 90
+              },
+              {
+                "type": "schrijfvak",
+                "lijnen": "leeg"
+              },
+              {
+                "type": "antwoord",
+                "blokken": [
+                  {
+                    "type": "afbeelding",
+                    "bron": "ant-s2.svg",
+                    "alt": "rechts, rijden",
+                    "hoogte": 70
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "samen",
+      "titel": "Pas op: niet van het bord!",
+      "opdracht": "Welke rij brengt de robot naar de vlag? Kies A, B of C.",
+      "notitie": "Bespreek rij C: na 2 keer rechts draaien kijkt de robot naar links. Dan rijdt hij van het bord. Dat kan niet.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "breedtes": [
+            2,
+            3,
+            2
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "stappen",
+                "stappen": [
+                  {
+                    "tekst": "**Waar** is de vlag?"
+                  },
+                  {
+                    "tekst": "**Voer** rij A uit met je vinger."
+                  },
+                  {
+                    "tekst": "Op de vlag? **Klaar.** Niet? Probeer de volgende rij."
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "afbeelding",
+                "bron": "s3.svg",
+                "alt": "Vlag in het midden",
+                "hoogte": 260
+              },
+              {
+                "type": "afbeelding",
+                "bron": "s3-A.svg",
+                "alt": "Rij A",
+                "hoogte": 58
+              },
+              {
+                "type": "afbeelding",
+                "bron": "s3-B.svg",
+                "alt": "Rij B",
+                "hoogte": 58
+              },
+              {
+                "type": "afbeelding",
+                "bron": "s3-C.svg",
+                "alt": "Rij C",
+                "hoogte": 58
+              }
+            ],
+            [
+              {
+                "type": "keuzes",
+                "kolommen": 1,
+                "opties": [
+                  {
+                    "tekst": "A",
+                    "uitleg": "Komt onderaan in het midden: 1 keer te veel gereden."
+                  },
+                  {
+                    "tekst": "B",
+                    "goed": true,
+                    "uitleg": "Goed: 'zelfde richting' doet niets."
+                  },
+                  {
+                    "tekst": "C",
+                    "uitleg": "Valt van het bord: na 2 keer rechts kijkt de robot naar links."
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "samen",
+      "titel": "Programmeer zelf",
+      "opdracht": "Teken het programma op je wisbordje.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "breedtes": [
+            2,
+            2,
+            3
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "stappen",
+                "stappen": [
+                  {
+                    "tekst": "**Waar** is de vlag?"
+                  },
+                  {
+                    "tekst": "**Draai** de robot die kant op."
+                  },
+                  {
+                    "tekst": "**Rijd** en controleer elke stap."
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "afbeelding",
+                "bron": "s4.svg",
+                "alt": "Vlag linksonder",
+                "hoogte": 300
+              }
+            ],
+            [
+              {
+                "type": "schrijfvak",
+                "lijnen": "leeg"
+              },
+              {
+                "type": "antwoord",
+                "blokken": [
+                  {
+                    "type": "afbeelding",
+                    "bron": "ant-s4.svg",
+                    "alt": "rechts, rijden, rijden",
+                    "hoogte": 70
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "check",
+      "titel": "Laat zien wat je kunt",
+      "opdracht": "Iedereen werkt alleen. Teken bij a de twee ontbrekende opdrachten. Teken bij b een programma.",
+      "notitie": "Ongeveer 80% goed: tweetallen starten in deel 2. Wie mist: 5 minuten in het tape-veld. Bij b zijn meer routes goed, bijvoorbeeld rechts, rijden, rijden, links, rijden, rijden.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "kolommen": [
+            [
+              {
+                "type": "tekst",
+                "grootte": "kop",
+                "tekst": "a.  Wat ontbreekt?"
+              },
+              {
+                "type": "afbeelding",
+                "bron": "ca.svg",
+                "alt": "Vlag linksonder",
+                "hoogte": 240
+              },
+              {
+                "type": "afbeelding",
+                "bron": "prog-ca.svg",
+                "alt": "rijden, rechts, rijden, twee lege vakjes, rijden",
+                "hoogte": 70
+              },
+              {
+                "type": "antwoord",
+                "blokken": [
+                  {
+                    "type": "afbeelding",
+                    "bron": "ant-ca.svg",
+                    "alt": "rijden, rechts",
+                    "hoogte": 60
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "tekst",
+                "grootte": "kop",
+                "tekst": "b.  Programmeer zelf"
+              },
+              {
+                "type": "afbeelding",
+                "bron": "cb.svg",
+                "alt": "Vlag rechtsonder",
+                "hoogte": 240
+              },
+              {
+                "type": "schrijfvak",
+                "lijnen": "leeg"
+              },
+              {
+                "type": "antwoord",
+                "blokken": [
+                  {
+                    "type": "tekst",
+                    "tekst": "bijvoorbeeld:"
+                  },
+                  {
+                    "type": "afbeelding",
+                    "bron": "ant-cb.svg",
+                    "alt": "rijden, rijden, rechts, rijden, rijden",
+                    "hoogte": 60
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "zelfstandig",
+      "titel": "Aan de slag met je maatje",
+      "opdracht": "Boekje deel 2: minimaal opdracht 9, 10, 11 en 13. Daarna 14 en 15. ★ 12 als je snel klaar bent.",
+      "notitie": "Opdracht 16 ruilen: tweetal 1 met 2, 3 met 4. Afsluiting (5 min): tweetallen testen elkaars opdracht 16. Bespreek de kapotte robot: 3 keer rechts draaien = 1 keer links. Daarna 'Dit kan ik nu!' invullen.",
+      "blokken": [
+        {
+          "type": "tekst",
+          "grootte": "kop",
+          "midden": true,
+          "tekst": "Kijkt de robot naar ==boven== of ==beneden==? Draai mee!"
+        },
+        {
+          "type": "label",
+          "tekst": "Wissel na elke opdracht van rol!",
+          "soort": "neutraal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,543 @@
+{
+  "id": "g5-rekenen-robot-algoritme-1",
+  "titel": "De robot programmeren (les 1): wat is een algoritme?",
+  "groep": "5",
+  "vak": "Rekenen",
+  "methode": "Instruct! 2 groep 5, parkeerweek blok 3 en 4, rijke rekenles 1",
+  "onderwerp": "Algoritmes",
+  "duur": 22,
+  "edi": true,
+  "gemaakt": "2026-12-14",
+  "samenvatting": "Tekentaal, wat een algoritme is, de vier robotopdrachten en een programma uitvoeren op een 3 × 3-rooster. Daarna deel 1 van het boekje in tweetallen.",
+  "trefwoorden": [
+    "algoritme",
+    "stappenplan",
+    "robot",
+    "programmeren",
+    "richting",
+    "digitale geletterdheid"
+  ],
+  "lesdoel": "een stappenplan of algoritme uitvoeren",
+  "succescriterium": "een programma kan uitvoeren en kan zeggen waar de robot eindigt.",
+  "lesdoelInHoek": true,
+  "paginas": [
+    {
+      "fase": "lesdoel",
+      "notitie": "Plak vooraf met schilderstape een veld van 3 × 3 vakken op de grond (± 50 cm per vak). Wisbordjes klaar. 4 boekjes (1 per tweetal), scharen.",
+      "blokken": [
+        {
+          "type": "doel"
+        },
+        {
+          "type": "succes"
+        },
+        {
+          "type": "afbeelding",
+          "bron": "leeg-start.svg",
+          "alt": "De robot op een rooster van 3 bij 3",
+          "hoogte": 260
+        }
+      ]
+    },
+    {
+      "fase": "voorkennis",
+      "titel": "Waar kom je uit?",
+      "opdracht": "Loop rechtdoor. Bij het kruispunt ga je **rechtsaf**. Kies A, B of C.",
+      "notitie": "Kinderen wijzen eerst met hun vinger op het bord. Laat iemand voordoen hoe je bij het kruispunt draait.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "breedtes": [
+            3,
+            2
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "afbeelding",
+                "bron": "kruispunt.svg",
+                "alt": "Een kruispunt met de uitgangen A, B en C"
+              }
+            ],
+            [
+              {
+                "type": "keuzes",
+                "kolommen": 1,
+                "opties": [
+                  {
+                    "tekst": "A",
+                    "uitleg": "Dan ga je rechtdoor, niet rechtsaf."
+                  },
+                  {
+                    "tekst": "B",
+                    "uitleg": "Denkfout: dat is linksaf."
+                  },
+                  {
+                    "tekst": "C",
+                    "goed": true,
+                    "uitleg": "Goed: rechtsaf."
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "instructie",
+      "titel": "Tekentaal",
+      "opdracht": "Ik vertel. Jij tekent op je wisbordje. Je ziet het voorbeeld niet!",
+      "notitie": "Teken zelf stiekem een trapje (3 treden). Vertel eerst vaag: 'Trek een lijn een beetje omhoog en dan een stukje opzij.' Vergelijk de wisbordjes: allemaal anders! Dan precies: 'Zet je stift op een hokje. 1 hokje omhoog. 1 hokje naar rechts. 1 hokje omhoog ...' Vergelijk opnieuw. Conclusie: precieze stappen in de goede volgorde geven hetzelfde resultaat.",
+      "blokken": [
+        {
+          "type": "schrijfvak",
+          "label": "Wat heb ik getekend?"
+        }
+      ]
+    },
+    {
+      "fase": "instructie",
+      "titel": "Wat is een algoritme?",
+      "opdracht": "Duidelijke stappen die **steeds hetzelfde** eindresultaat geven: dat is een **algoritme**.",
+      "notitie": "Vraag om eigen voorbeelden met en zonder algoritme. Met: tanden poetsen met de app-timer? Een recept, een bouwtekening, de route naar school. Zonder: vrij tekenen, een spel verzinnen.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "kolommen": [
+            [
+              {
+                "type": "label",
+                "tekst": "wel een algoritme",
+                "soort": "goed"
+              },
+              {
+                "type": "tekst",
+                "tekst": "een vliegtuigje vouwen met een stappenplan\n\neen LEGO-auto bouwen met de bouwtekening"
+              }
+            ],
+            [
+              {
+                "type": "label",
+                "tekst": "geen algoritme",
+                "soort": "fout"
+              },
+              {
+                "type": "tekst",
+                "tekst": "een verhaal verzinnen\n\neen schilderij maken van wat je zelf wilt"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "instructie",
+      "titel": "De robot",
+      "opdracht": "De robot doet **alleen** deze opdrachten. Precies wat er staat.",
+      "notitie": "Ga zelf in het tape-veld staan: jij bent de robot. Doe elke opdracht voor. Kan de robot achteruit? Nee, daar is geen opdracht voor. Twee keer draaien en dan rijden is iets anders. Springen of schuin: ook niet. Zonder opdrachten doet de robot niets.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "breedtes": [
+            3,
+            1
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "afbeelding",
+                "bron": "opdrachten.svg",
+                "alt": "De vier opdrachten van de robot"
+              }
+            ],
+            [
+              {
+                "type": "afbeelding",
+                "bron": "leeg-start.svg",
+                "alt": "De robot linksboven, hij kijkt naar rechts",
+                "hoogte": 260
+              },
+              {
+                "type": "tekst",
+                "grootte": "klein",
+                "tekst": "De oranje punt is de **voorkant**."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "voordoen",
+      "titel": "Ik voer het programma uit",
+      "opdracht": "Kijk en luister.",
+      "notitie": "Wijs elke opdracht aan en zeg hardop: 'De robot draait op zijn plek naar rechts: nu kijkt hij naar beneden. Hij rijdt 1 vakje. Hij draait naar links: nu kijkt hij weer naar rechts. Rijden. Hij blijft in dezelfde richting. Nog 1 vakje: bij de vlag!' Tel samen: 6 opdrachten.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "breedtes": [
+            2,
+            3
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "stappen",
+                "stappen": [
+                  {
+                    "tekst": "**Zet** de robot neer.",
+                    "klein": "Waar staat hij? Welke kant kijkt hij op?"
+                  },
+                  {
+                    "tekst": "**Lees** één opdracht."
+                  },
+                  {
+                    "tekst": "**Doe** alleen die opdracht."
+                  },
+                  {
+                    "tekst": "**Klaar?** Waar staat de robot nu?"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "afbeelding",
+                "bron": "voordoen1.svg",
+                "alt": "De route van de robot naar de vlag",
+                "hoogte": 250
+              },
+              {
+                "type": "afbeelding",
+                "bron": "prog-voordoen1.svg",
+                "alt": "Het programma: rechts, rijden, links, rijden, zelfde richting, rijden",
+                "hoogte": 90
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "voordoen",
+      "titel": "Waar eindigt de robot?",
+      "opdracht": "Kijk en luister.",
+      "notitie": "Teken met de pen hoe de robot rijdt, stap voor stap. 'Rijden, rijden: nu sta ik rechtsboven. Rechts draaien: ik kijk naar beneden. Rijden: middelste rij, rechts.' Druk op Antwoord.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "breedtes": [
+            2,
+            3
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "stappen",
+                "stappen": [
+                  {
+                    "tekst": "**Zet** de robot neer.",
+                    "klein": "Waar staat hij? Welke kant kijkt hij op?"
+                  },
+                  {
+                    "tekst": "**Lees** één opdracht."
+                  },
+                  {
+                    "tekst": "**Doe** alleen die opdracht."
+                  },
+                  {
+                    "tekst": "**Klaar?** Waar staat de robot nu?"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "afbeelding",
+                "bron": "leeg-start.svg",
+                "alt": "De robot linksboven",
+                "hoogte": 340
+              },
+              {
+                "type": "afbeelding",
+                "bron": "prog-voordoen2.svg",
+                "alt": "rijden, rijden, rechts, rijden",
+                "hoogte": 90
+              },
+              {
+                "type": "antwoord",
+                "blokken": [
+                  {
+                    "type": "tekst",
+                    "tekst": "De robot eindigt in de **middelste rij, rechts**."
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "samen",
+      "titel": "Waar eindigt de robot?",
+      "opdracht": "Teken een 3 × 3-rooster op je wisbordje. Zet een kruisje waar de robot eindigt.",
+      "notitie": "Laat een kind in het tape-veld de robot zijn nadat de wisbordjes omhoog zijn. Klopt het?",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "breedtes": [
+            2,
+            3
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "stappen",
+                "stappen": [
+                  {
+                    "tekst": "**Zet** de robot neer.",
+                    "klein": "Waar staat hij? Welke kant kijkt hij op?"
+                  },
+                  {
+                    "tekst": "**Lees** één opdracht."
+                  },
+                  {
+                    "tekst": "**Doe** alleen die opdracht."
+                  },
+                  {
+                    "tekst": "**Klaar?** Waar staat de robot nu?"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "afbeelding",
+                "bron": "leeg-start.svg",
+                "alt": "De robot linksboven",
+                "hoogte": 340
+              },
+              {
+                "type": "afbeelding",
+                "bron": "prog-samen1.svg",
+                "alt": "rijden, rechts, rijden, zelfde richting, rijden",
+                "hoogte": 90
+              },
+              {
+                "type": "antwoord",
+                "blokken": [
+                  {
+                    "type": "tekst",
+                    "tekst": "Onderste rij, in het **midden**."
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "samen",
+      "titel": "Hoeveel opdrachten?",
+      "opdracht": "De robot rijdt over de stippellijn. Teken de opdrachten op je wisbordje en tel ze.",
+      "notitie": "Let op: bij de bocht moet de robot eerst draaien. Wie 3 opdrachten heeft, vergeet het draaien.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "breedtes": [
+            2,
+            3
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "afbeelding",
+                "bron": "samen2.svg",
+                "alt": "Route: één vakje naar rechts, dan twee naar beneden",
+                "hoogte": 340
+              }
+            ],
+            [
+              {
+                "type": "schrijfvak",
+                "lijnen": "leeg"
+              },
+              {
+                "type": "antwoord",
+                "blokken": [
+                  {
+                    "type": "tekst",
+                    "tekst": "**4 opdrachten**: rijden, rechts, rijden, rijden"
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "samen",
+      "titel": "A, B of C?",
+      "opdracht": "Waar eindigt de robot? Kies A, B of C.",
+      "notitie": "Zet 'voor de robot' centraal: na de eerste draai kijkt hij naar beneden. Links voor de robot is dan rechts voor ons!",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "breedtes": [
+            3,
+            2
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "afbeelding",
+                "bron": "samen3.svg",
+                "alt": "Rooster met A, B en C",
+                "hoogte": 330
+              },
+              {
+                "type": "afbeelding",
+                "bron": "prog-samen3.svg",
+                "alt": "rechts, rijden, rijden, links, rijden",
+                "hoogte": 90
+              }
+            ],
+            [
+              {
+                "type": "keuzes",
+                "kolommen": 1,
+                "opties": [
+                  {
+                    "tekst": "A",
+                    "goed": true,
+                    "uitleg": "Goed: naar beneden, dan voor de robot links = naar rechts."
+                  },
+                  {
+                    "tekst": "B",
+                    "uitleg": "Denkfout: maar 1 keer gereden voor de draai. Er staan er 2."
+                  },
+                  {
+                    "tekst": "C",
+                    "uitleg": "Denkfout: 2 vakjes na de laatste draai. Er staat er 1."
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "check",
+      "titel": "Waar eindigt de robot?",
+      "opdracht": "Iedereen werkt alleen. Teken twee roosters op je wisbordje: a en b.",
+      "notitie": "Ongeveer 80% goed: tweetallen starten. Wie mist: 5 minuten in het tape-veld, zelf de robot zijn (verlengde instructie).",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "kolommen": [
+            [
+              {
+                "type": "som",
+                "tekst": "a."
+              },
+              {
+                "type": "afbeelding",
+                "bron": "check-start.svg",
+                "alt": "De robot linksboven",
+                "hoogte": 250
+              },
+              {
+                "type": "afbeelding",
+                "bron": "prog-check-a.svg",
+                "alt": "rijden, rechts, rijden",
+                "hoogte": 70
+              },
+              {
+                "type": "antwoord",
+                "blokken": [
+                  {
+                    "type": "tekst",
+                    "tekst": "het **middelste** vakje"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "som",
+                "tekst": "b."
+              },
+              {
+                "type": "afbeelding",
+                "bron": "check-start.svg",
+                "alt": "De robot linksboven",
+                "hoogte": 250
+              },
+              {
+                "type": "afbeelding",
+                "bron": "prog-check-b.svg",
+                "alt": "rijden, rijden, rechts, rijden, rijden",
+                "hoogte": 70
+              },
+              {
+                "type": "antwoord",
+                "blokken": [
+                  {
+                    "type": "tekst",
+                    "tekst": "**rechtsonder**"
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "zelfstandig",
+      "titel": "Aan de slag met je maatje",
+      "opdracht": "Boekje **De robot programmeren**: begin met opdracht 1 (Tekentaal) en 3 (knippen). Dan 4, 5, 6 en 8. ★ 7 op de tegels.",
+      "notitie": "Tekentaal: rug tegen rug, het tekenblad zit achterin. Afsluiting (5 min): een tweetal speelt opdracht 5d voor in het tape-veld. Vraag: wat is een algoritme?",
+      "blokken": [
+        {
+          "type": "raster",
+          "kolommen": 2,
+          "blokken": [
+            {
+              "type": "tekst",
+              "grootte": "kop",
+              "midden": true,
+              "tekst": "Programmeur"
+            },
+            {
+              "type": "tekst",
+              "grootte": "kop",
+              "midden": true,
+              "tekst": "Robotbestuurder"
+            },
+            {
+              "type": "tekst",
+              "midden": true,
+              "tekst": "leest de opdrachten één voor één voor"
+            },
+            {
+              "type": "tekst",
+              "midden": true,
+              "tekst": "schuift de robot, precies zoals het staat"
+            }
+          ]
+        },
+        {
+          "type": "label",
+          "tekst": "Wissel na elke opdracht van rol!",
+          "soort": "neutraal"
+        }
+      ]
+    }
+  ]
+}

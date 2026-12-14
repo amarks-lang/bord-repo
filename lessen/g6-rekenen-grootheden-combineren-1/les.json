@@ -1,0 +1,546 @@
+{
+  "id": "g6-rekenen-grootheden-combineren-1",
+  "titel": "Grootheden combineren (les 1): wat is per?",
+  "groep": "6",
+  "vak": "Rekenen",
+  "methode": "Instruct! 2 groep 6, parkeerweek blok 3 en 4, rijke rekenles 1",
+  "onderwerp": "Meten",
+  "duur": 20,
+  "edi": true,
+  "gemaakt": "2026-12-14",
+  "samenvatting": "Grootheden en eenheden, 'per' betekent 'voor elke', en zeggen welke twee grootheden er gecombineerd worden. Daarna werken de teams in het boekje.",
+  "trefwoorden": [
+    "grootheden",
+    "eenheden",
+    "per",
+    "meten",
+    "samengestelde grootheden"
+  ],
+  "lesdoel": "verschillende grootheden combineren",
+  "succescriterium": "bij een zin met per kan zeggen welke twee grootheden samen gaan.",
+  "lesdoelInHoek": true,
+  "paginas": [
+    {
+      "fase": "lesdoel",
+      "notitie": "Zet klaar: klok, liniaal of meetlint, maatbeker, weegschaal, portemonnee, een kop thee. Per tweetal of drietal één meetinstrument en een boekje. Vandaag gaat het scherm na de instructie uit: de teams werken in het boekje.",
+      "blokken": [
+        {
+          "type": "doel"
+        },
+        {
+          "type": "succes"
+        },
+        {
+          "type": "afbeelding",
+          "bron": "grootheden.svg",
+          "alt": "Vijf dingen die je kunt meten: tijd, afstand, inhoud, gewicht, kosten",
+          "hoogte": 170
+        }
+      ]
+    },
+    {
+      "fase": "voorkennis",
+      "titel": "Hoe hoog is een kliko ongeveer?",
+      "opdracht": "Schrijf de letter op je wisbordje.",
+      "notitie": "Even ophalen: welke maat past? Hand tegen de muur: tot ongeveer je borst.",
+      "blokken": [
+        {
+          "type": "tekst",
+          "grootte": "kop",
+          "tekst": "Een kliko is ongeveer 1 ==?== hoog."
+        },
+        {
+          "type": "keuzes",
+          "kolommen": 2,
+          "opties": [
+            {
+              "tekst": "millimeter",
+              "uitleg": "Veel te klein: zo dik is een paperclip."
+            },
+            {
+              "tekst": "centimeter",
+              "uitleg": "Te klein: zo breed is je pink."
+            },
+            {
+              "tekst": "decimeter",
+              "uitleg": "Te klein: zo lang is je hand."
+            },
+            {
+              "tekst": "meter",
+              "goed": true,
+              "uitleg": "Goed: ongeveer tot je borst."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "instructie",
+      "titel": "Wat kun je meten?",
+      "opdracht": "Iets wat je kunt meten heet een **grootheid**.",
+      "notitie": "Pak de spullen één voor één: 'Wat meet je hiermee?' Tijd: klok, maar voor dagen of weken een kalender. Afstand: liniaal, rolmaat, meetwiel. Inhoud: maatbeker, of een spuitje voor heel weinig. Gewicht: weegschaal, voor een vrachtwagen een weegbrug. Kosten: euro's. Kosten is eigenlijk geen grootheid uit de natuurkunde, maar we gebruiken het wel zo.",
+      "blokken": [
+        {
+          "type": "afbeelding",
+          "bron": "grootheden.svg",
+          "alt": "tijd, afstand, inhoud, gewicht, kosten",
+          "hoogte": 150
+        },
+        {
+          "type": "raster",
+          "kolommen": 5,
+          "blokken": [
+            {
+              "type": "tekst",
+              "midden": true,
+              "tekst": "klok\nkalender"
+            },
+            {
+              "type": "tekst",
+              "midden": true,
+              "tekst": "liniaal\nmeetlint"
+            },
+            {
+              "type": "tekst",
+              "midden": true,
+              "tekst": "maatbeker\nspuitje"
+            },
+            {
+              "type": "tekst",
+              "midden": true,
+              "tekst": "weegschaal\nweegbrug"
+            },
+            {
+              "type": "tekst",
+              "midden": true,
+              "tekst": "kassabon\nprijskaartje"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "instructie",
+      "titel": "Grootheid en eenheid",
+      "opdracht": "De **grootheid** is wat je meet. De **eenheid** is waarin je het meet.",
+      "notitie": "Vraag bij tijd: welke eenheden ken je nog? Minuten, seconden, dagen, weken, maanden, jaren. Laat de klas per grootheid eenheden noemen en schrijf ze in de vakken.",
+      "blokken": [
+        {
+          "type": "som",
+          "tekst": "45 ==minuten==  →  grootheid: **tijd**",
+          "grootte": "groot"
+        },
+        {
+          "type": "raster",
+          "kolommen": 5,
+          "blokken": [
+            {
+              "type": "schrijfvak",
+              "label": "tijd",
+              "lijnen": "leeg"
+            },
+            {
+              "type": "schrijfvak",
+              "label": "afstand",
+              "lijnen": "leeg"
+            },
+            {
+              "type": "schrijfvak",
+              "label": "inhoud",
+              "lijnen": "leeg"
+            },
+            {
+              "type": "schrijfvak",
+              "label": "gewicht",
+              "lijnen": "leeg"
+            },
+            {
+              "type": "schrijfvak",
+              "label": "kosten",
+              "lijnen": "leeg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "instructie",
+      "titel": "Per = voor elke",
+      "opdracht": "Met **per** laat je zien hoeveel iets is voor elk stuk, elk uur of elke liter.",
+      "notitie": "Lees de bovenste zin voor, tik dan op het vraagteken. Vraag: waar hoor je 'per' nog? Per week, per stuk, per kilo, per persoon.",
+      "blokken": [
+        {
+          "type": "som",
+          "tekst": "50 minuten ==per== les",
+          "grootte": "groot"
+        },
+        {
+          "type": "som",
+          "tekst": "50 minuten {{voor elke}} les",
+          "grootte": "groot"
+        },
+        {
+          "type": "schrijfvak",
+          "label": "Nog meer zinnen met per",
+          "lijnen": "lijnen"
+        }
+      ]
+    },
+    {
+      "fase": "voordoen",
+      "titel": "Ik drink ... per ...",
+      "opdracht": "Kijk en luister. Twee dingen die je meet kun je **combineren**.",
+      "notitie": "Hardop met de kop thee: 'Hoeveel zit erin? Ongeveer 250 ml, een kwart liter. Hoe lang doe ik erover? Zeg 2 minuten.' Schrijf: ik drink 250 ml per 2 minuten. 'Met voor elke: voor elke 2 minuten drink ik 250 ml. Bij 250 ml meet ik inhoud, bij 2 minuten tijd. Ik combineer inhoud en tijd.'",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "breedtes": [
+            2,
+            1,
+            2
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "stappen",
+                "stappen": [
+                  {
+                    "tekst": "Lees de zin met **voor elke**."
+                  },
+                  {
+                    "tekst": "Wat meet je bij het **eerste** getal?"
+                  },
+                  {
+                    "tekst": "Wat meet je bij het **tweede** getal?"
+                  },
+                  {
+                    "tekst": "Zeg: ik combineer **...** en **...**"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "afbeelding",
+                "bron": "thee.svg",
+                "alt": "Een kop thee",
+                "hoogte": 220
+              }
+            ],
+            [
+              {
+                "type": "schrijfvak",
+                "label": "Ik drink ... per ...",
+                "lijnen": "lijnen"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "voordoen",
+      "titel": "Schepsnoep",
+      "opdracht": "Kijk en luister.",
+      "notitie": "Hardop: 'Voor elke 100 gram betaal ik € 1,50. € 1,50: dat zijn kosten. 100 gram: dat is gewicht. Ik combineer kosten en gewicht.' Vraag: waar zie je dat nog? Op de markt: een prijs per kilo of per 250 gram.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "breedtes": [
+            2,
+            3
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "stappen",
+                "stappen": [
+                  {
+                    "tekst": "Lees de zin met **voor elke**."
+                  },
+                  {
+                    "tekst": "Wat meet je bij het **eerste** getal?"
+                  },
+                  {
+                    "tekst": "Wat meet je bij het **tweede** getal?"
+                  },
+                  {
+                    "tekst": "Zeg: ik combineer **...** en **...**"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "som",
+                "tekst": "€ 1,50 per 100 gram"
+              },
+              {
+                "type": "schrijfvak",
+                "lijnen": "lijnen"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "samen",
+      "titel": "De bus rijdt 50 km per uur.",
+      "opdracht": "Welke twee grootheden combineer je? Kies A, B of C.",
+      "notitie": "Eerst fluisteren in je tweetal, dan wisbordjes omhoog. Bespreek de denkfout bij B.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "breedtes": [
+            2,
+            3
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "stappen",
+                "stappen": [
+                  {
+                    "tekst": "Lees de zin met **voor elke**."
+                  },
+                  {
+                    "tekst": "Wat meet je bij het **eerste** getal?"
+                  },
+                  {
+                    "tekst": "Wat meet je bij het **tweede** getal?"
+                  },
+                  {
+                    "tekst": "Zeg: ik combineer **...** en **...**"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "keuzes",
+                "kolommen": 1,
+                "opties": [
+                  {
+                    "tekst": "afstand en tijd",
+                    "goed": true,
+                    "uitleg": "Goed: km is afstand, uur is tijd."
+                  },
+                  {
+                    "tekst": "kosten en tijd",
+                    "uitleg": "Denkfout: 50 is hier geen bedrag. Kijk naar de eenheid: km."
+                  },
+                  {
+                    "tekst": "afstand en gewicht",
+                    "uitleg": "Denkfout: een uur meet je met de klok, niet met de weegschaal."
+                  }
+                ]
+              },
+              {
+                "type": "schrijfvak",
+                "lijnen": "leeg",
+                "hoogte": 120
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "samen",
+      "titel": "Appels kosten € 2 per kilo.",
+      "opdracht": "Schrijf de zin met **voor elke**. Welke grootheden combineer je?",
+      "notitie": "Wisbordjes omhoog. Let op leerlingen die 'gewicht en gewicht' schrijven: € 2 is een bedrag.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "breedtes": [
+            2,
+            3
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "stappen",
+                "stappen": [
+                  {
+                    "tekst": "Lees de zin met **voor elke**."
+                  },
+                  {
+                    "tekst": "Wat meet je bij het **eerste** getal?"
+                  },
+                  {
+                    "tekst": "Wat meet je bij het **tweede** getal?"
+                  },
+                  {
+                    "tekst": "Zeg: ik combineer **...** en **...**"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "schrijfvak",
+                "lijnen": "lijnen"
+              },
+              {
+                "type": "antwoord",
+                "blokken": [
+                  {
+                    "type": "tekst",
+                    "grootte": "groot",
+                    "tekst": "Voor elke kilo betaal je € 2."
+                  },
+                  {
+                    "type": "tekst",
+                    "tekst": "Ik combineer **kosten** en **gewicht**."
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "samen",
+      "titel": "Waarmee meet je inhoud?",
+      "opdracht": "Kies A, B of C.",
+      "notitie": "Even terug naar de meetinstrumenten. De teams hebben er straks zelf één.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "breedtes": [
+            3,
+            2
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "keuzes",
+                "kolommen": 1,
+                "opties": [
+                  {
+                    "tekst": "liniaal",
+                    "uitleg": "Denkfout: met een liniaal meet je lengte, geen inhoud."
+                  },
+                  {
+                    "tekst": "maatbeker",
+                    "goed": true,
+                    "uitleg": "Goed: daarop lees je ml of liter af."
+                  },
+                  {
+                    "tekst": "weegschaal",
+                    "uitleg": "Denkfout: een weegschaal meet gewicht, geen inhoud."
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "schrijfvak",
+                "label": "Waarmee nog meer?",
+                "lijnen": "leeg"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "check",
+      "titel": "Welke twee grootheden?",
+      "opdracht": "Iedereen werkt alleen. Schrijf bij a en b de twee grootheden op.",
+      "notitie": "Ongeveer 80% goed: teams starten. Wie mist, komt 5 minuten aan de instructietafel (fietsen: ik fiets ... km per uur; snoep € 1 per 100 g: wat kost 200 g?).",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "kolommen": [
+            [
+              {
+                "type": "tekst",
+                "grootte": "kop",
+                "tekst": "a.  Je krijgt € 3 per week."
+              },
+              {
+                "type": "schrijfvak",
+                "lijnen": "leeg"
+              },
+              {
+                "type": "antwoord",
+                "tekst": "**kosten** en **tijd**"
+              }
+            ],
+            [
+              {
+                "type": "tekst",
+                "grootte": "kop",
+                "tekst": "b.  De hond eet 300 gram per dag."
+              },
+              {
+                "type": "schrijfvak",
+                "lijnen": "leeg"
+              },
+              {
+                "type": "antwoord",
+                "tekst": "**gewicht** en **tijd**"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "zelfstandig",
+      "titel": "Aan de slag in je team",
+      "opdracht": "Boekje **Meten & combineren**: opdracht 1 tot en met 6. Klaar? Dan ★ opdracht 7.",
+      "notitie": "Deel de meetinstrumenten uit. Bij opdracht 5 mogen de teams door het lokaal. Spreek af hoe hard je mag praten. Afsluiting (5 min): 2 of 3 teams lezen een meting voor. De klas zegt welke grootheden het zijn.",
+      "blokken": [
+        {
+          "type": "raster",
+          "kolommen": 3,
+          "blokken": [
+            {
+              "type": "tekst",
+              "grootte": "kop",
+              "midden": true,
+              "tekst": "Voorlezer"
+            },
+            {
+              "type": "tekst",
+              "grootte": "kop",
+              "midden": true,
+              "tekst": "Schrijver"
+            },
+            {
+              "type": "tekst",
+              "grootte": "kop",
+              "midden": true,
+              "tekst": "Controleur"
+            },
+            {
+              "type": "tekst",
+              "midden": true,
+              "tekst": "leest de opdracht hardop"
+            },
+            {
+              "type": "tekst",
+              "midden": true,
+              "tekst": "schrijft op waar jullie het over eens zijn"
+            },
+            {
+              "type": "tekst",
+              "midden": true,
+              "tekst": "vraagt: kan iedereen het uitleggen?"
+            }
+          ]
+        },
+        {
+          "type": "label",
+          "tekst": "Wissel na elke opdracht van rol!",
+          "soort": "neutraal"
+        }
+      ]
+    }
+  ]
+}
