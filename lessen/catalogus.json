@@ -122,7 +122,7 @@
     },
     {
       "id": "g6-rekenen-grootheden-combineren-1",
-      "titel": "Grootheden combineren (les 1): wat is per?",
+      "titel": "Grootheden combineren (les 1): per, km/u en de verhoudingstabel",
       "groep": "6",
       "vak": "Rekenen",
       "methode": "Instruct! 2 groep 6, parkeerweek blok 3 en 4, rijke rekenles 1",
@@ -130,7 +130,7 @@
       "duur": 20,
       "edi": true,
       "gemaakt": "2026-12-14",
-      "samenvatting": "Grootheden en eenheden, 'per' betekent 'voor elke', en zeggen welke twee grootheden er gecombineerd worden. Daarna werken de teams in het boekje.",
+      "samenvatting": "Grootheden en eenheden, per = voor elke, snelheid in km/u en m/u, en rekenen met per in de verhoudingstabel. Daarna deel 1 van het boekje (met de dierenrace).",
       "trefwoorden": [
         "grootheden",
         "eenheden",
@@ -141,7 +141,7 @@
     },
     {
       "id": "g6-rekenen-grootheden-combineren-2",
-      "titel": "Grootheden combineren (les 2): kosten, snelheid en km/u",
+      "titel": "Grootheden combineren (les 2): ons onderzoek",
       "groep": "6",
       "vak": "Rekenen",
       "methode": "Instruct! 2 groep 6, parkeerweek blok 3 en 4, rijke rekenles 1",
@@ -149,12 +149,13 @@
       "duur": 20,
       "edi": true,
       "gemaakt": "2026-12-14",
-      "samenvatting": "Kosten per liter en per gram, afstand en tijd als snelheid, handige eenheden en korter schrijven met km/u en m/u. Daarna deel 2 van het boekje.",
+      "samenvatting": "Een echt onderzoek in teams: zelf twee grootheden meten (snelheid, water uit de kraan of prijs per kilo), omrekenen in de verhoudingstabel en een conclusie met per presenteren.",
       "trefwoorden": [
         "grootheden",
         "per",
-        "snelheid",
-        "km/u",
+        "onderzoek",
+        "meten",
+        "verhoudingstabel",
         "samengestelde grootheden"
       ]
     },

@@ -1,6 +1,6 @@
 {
   "id": "g6-rekenen-grootheden-combineren-2",
-  "titel": "Grootheden combineren (les 2): kosten, snelheid en km/u",
+  "titel": "Grootheden combineren (les 2): ons onderzoek",
   "groep": "6",
   "vak": "Rekenen",
   "methode": "Instruct! 2 groep 6, parkeerweek blok 3 en 4, rijke rekenles 1",
@@ -8,63 +8,60 @@
   "duur": 20,
   "edi": true,
   "gemaakt": "2026-12-14",
-  "samenvatting": "Kosten per liter en per gram, afstand en tijd als snelheid, handige eenheden en korter schrijven met km/u en m/u. Daarna deel 2 van het boekje.",
+  "samenvatting": "Een echt onderzoek in teams: zelf twee grootheden meten (snelheid, water uit de kraan of prijs per kilo), omrekenen in de verhoudingstabel en een conclusie met per presenteren.",
   "trefwoorden": [
     "grootheden",
     "per",
-    "snelheid",
-    "km/u",
+    "onderzoek",
+    "meten",
+    "verhoudingstabel",
     "samengestelde grootheden"
   ],
   "lesdoel": "verschillende grootheden combineren",
-  "succescriterium": "kan zeggen welke twee grootheden samen gaan, en km/u kan lezen en schrijven.",
+  "succescriterium": "met mijn team kan meten, rekenen met per en een conclusie kan trekken.",
   "lesdoelInHoek": true,
   "paginas": [
     {
       "fase": "lesdoel",
-      "notitie": "Vandaag: kosten per liter en per gram, en snelheid. Daarna werken de teams in deel 2 van het boekje.",
+      "notitie": "Les 2 van 2: het onderzoek. Klaarzetten per kaart: A meetlint van 10 m, stopwatch, krijt of tape. B maatbeker van 1 liter, stopwatch, emmer, doekje. C weegschaal en 3 verpakkingen met de prijskaartjes uit de lesopzet.",
       "blokken": [
         {
           "type": "doel"
         },
         {
-          "type": "succes"
+          "type": "succes",
+          "tekst": "met mijn team kan meten, rekenen met per en een conclusie kan trekken."
         },
         {
           "type": "afbeelding",
-          "bron": "autos.svg",
-          "alt": "Een auto rijdt 60 km in 1 uur",
-          "hoogte": 160
+          "bron": "grootheden.svg",
+          "alt": "tijd, afstand, inhoud, gewicht, kosten",
+          "hoogte": 150
         }
       ]
     },
     {
       "fase": "voorkennis",
-      "titel": "Wat betekent per?",
-      "opdracht": "Kies A, B of C.",
-      "notitie": "Laat één team een meting van gisteren voorlezen. Welke grootheden waren dat?",
+      "titel": "10 meter in 8 seconden",
+      "opdracht": "Welke zin klopt? Kies A, B of C.",
+      "notitie": "Even terug naar 'per' en de volgorde van de getallen.",
       "blokken": [
-        {
-          "type": "som",
-          "tekst": "5 euro ==per== week",
-          "grootte": "groot"
-        },
         {
           "type": "keuzes",
           "kolommen": 1,
           "opties": [
             {
-              "tekst": "5 euro voor elke week",
+              "tekst": "8 seconden per 10 meter",
               "goed": true,
-              "uitleg": "Goed: per = voor elke."
+              "uitleg": "Goed: voor elke 10 meter 8 seconden."
             },
             {
-              "tekst": "5 euro in 5 weken",
-              "uitleg": "Denkfout: dan krijg je maar 1 euro per week."
+              "tekst": "10 seconden per 8 meter",
+              "uitleg": "Denkfout: de getallen zijn omgedraaid."
             },
             {
-              "tekst": "5 euro, één keer",
-              "uitleg": "Denkfout: per betekent dat het elke week terugkomt."
+              "tekst": "80 meter per seconde",
+              "uitleg": "Denkfout: je mag de getallen niet zomaar keer elkaar doen."
             }
           ]
         }
@@ -72,170 +69,9 @@
     },
     {
       "fase": "instructie",
-      "titel": "Afstand en tijd: snelheid",
-      "opdracht": "60 km per uur: voor elk uur dat je rijdt, kom je 60 km verder.",
-      "notitie": "Combineer je afstand en tijd, dan zeg je hoe snel iets gaat: de snelheid. Vraag: waar zie je dat? Verkeersborden, de teller in de auto, een fietscomputer.",
-      "blokken": [
-        {
-          "type": "afbeelding",
-          "bron": "autos.svg",
-          "alt": "Een auto rijdt 60 km in 1 uur",
-          "hoogte": 200
-        },
-        {
-          "type": "som",
-          "tekst": "afstand + tijd = ==snelheid==",
-          "grootte": "groot"
-        }
-      ]
-    },
-    {
-      "fase": "voordoen",
-      "titel": "Benzine kost € 2 per liter.",
-      "opdracht": "Kijk en luister.",
-      "notitie": "Hardop met het stappenplan: 'Voor elke liter betaal je € 2. € 2 is kosten, liter is inhoud. Ik combineer kosten en inhoud.' Vraag: wat kost ook ongeveer € 2 per liter? Frisdrank, shampoo, verf.",
-      "blokken": [
-        {
-          "type": "kolommen",
-          "breedtes": [
-            2,
-            3
-          ],
-          "kolommen": [
-            [
-              {
-                "type": "stappen",
-                "stappen": [
-                  {
-                    "tekst": "Lees de zin met **voor elke**."
-                  },
-                  {
-                    "tekst": "Wat meet je bij het **eerste** getal?"
-                  },
-                  {
-                    "tekst": "Wat meet je bij het **tweede** getal?"
-                  },
-                  {
-                    "tekst": "Zeg: ik combineer **...** en **...**"
-                  }
-                ]
-              }
-            ],
-            [
-              {
-                "type": "som",
-                "tekst": "€ 2 per liter",
-                "grootte": "groot"
-              },
-              {
-                "type": "schrijfvak",
-                "lijnen": "lijnen"
-              }
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "fase": "voordoen",
-      "titel": "Noten op de markt",
-      "opdracht": "Kijk en luister.",
-      "notitie": "'Voor elke 250 gram betaal ik € 3. Ik combineer kosten en gewicht.' Reken voor in de tabel: 500 gram is 2 keer zoveel, dus € 6. En 1 kilo? 4 × 250 g, dus € 12.",
-      "blokken": [
-        {
-          "type": "kolommen",
-          "breedtes": [
-            2,
-            3
-          ],
-          "kolommen": [
-            [
-              {
-                "type": "stappen",
-                "stappen": [
-                  {
-                    "tekst": "Lees de zin met **voor elke**."
-                  },
-                  {
-                    "tekst": "Wat meet je bij het **eerste** getal?"
-                  },
-                  {
-                    "tekst": "Wat meet je bij het **tweede** getal?"
-                  },
-                  {
-                    "tekst": "Zeg: ik combineer **...** en **...**"
-                  }
-                ]
-              }
-            ],
-            [
-              {
-                "type": "som",
-                "tekst": "€ 3 per 250 gram"
-              },
-              {
-                "type": "schrijfvak",
-                "label": "Wat kost 500 gram? En 1 kilo?"
-              }
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "fase": "samen",
-      "titel": "Hoe ver kruipt een slak in een uur?",
-      "opdracht": "Kies A, B of C.",
-      "notitie": "Gebruik een handige eenheid: 5 meter per uur kun je je beter voorstellen dan 0,005 km per uur. Korter: 5 m/u. Zo ook 60 km/u.",
-      "blokken": [
-        {
-          "type": "tekst",
-          "grootte": "kop",
-          "tekst": "Een slak kruipt ongeveer 5 ==?== per uur."
-        },
-        {
-          "type": "kolommen",
-          "breedtes": [
-            3,
-            2
-          ],
-          "kolommen": [
-            [
-              {
-                "type": "keuzes",
-                "kolommen": 1,
-                "opties": [
-                  {
-                    "tekst": "millimeter",
-                    "uitleg": "Te weinig: dan kom je in een uur nog geen centimeter."
-                  },
-                  {
-                    "tekst": "meter",
-                    "goed": true,
-                    "uitleg": "Goed: 5 m per uur. Korter: 5 m/u."
-                  },
-                  {
-                    "tekst": "kilometer",
-                    "uitleg": "Veel te snel: zo snel loopt een mens."
-                  }
-                ]
-              }
-            ],
-            [
-              {
-                "type": "schrijfvak",
-                "label": "Korter opschrijven",
-                "lijnen": "leeg"
-              }
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "fase": "samen",
-      "titel": "Een cheeta rent 100 km per uur.",
-      "opdracht": "Hoe schrijf je dat korter? Kies A, B of C.",
+      "titel": "Zo doe je een onderzoek",
+      "opdracht": "Vandaag meten en rekenen jullie zelf. Je combineert **twee grootheden**.",
+      "notitie": "Waarom 3 keer meten? Eén meting kan mislukken: te laat gedrukt, gestruikeld. Zet de 3 metingen op volgorde en neem de middelste: 9, 7, 8 wordt 7, 8, 9, dus 8.",
       "blokken": [
         {
           "type": "kolommen",
@@ -246,85 +82,43 @@
           "kolommen": [
             [
               {
-                "type": "keuzes",
-                "kolommen": 1,
-                "opties": [
-                  {
-                    "tekst": "100 km/sec",
-                    "uitleg": "Denkfout: sec is seconde, geen uur."
-                  },
-                  {
-                    "tekst": "100 dm/u",
-                    "uitleg": "Denkfout: dm is decimeter, geen kilometer."
-                  },
-                  {
-                    "tekst": "100 km/u",
-                    "goed": true,
-                    "uitleg": "Goed: km per uur."
-                  }
-                ]
-              }
-            ],
-            [
-              {
-                "type": "schrijfvak",
-                "lijnen": "leeg"
-              }
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "fase": "samen",
-      "titel": "Mees fietst 18 km per uur.",
-      "opdracht": "Wat betekent dat? Kies A, B of C.",
-      "blokken": [
-        {
-          "type": "kolommen",
-          "breedtes": [
-            1,
-            2
-          ],
-          "kolommen": [
-            [
-              {
                 "type": "stappen",
                 "stappen": [
                   {
-                    "tekst": "Lees de zin met **voor elke**."
+                    "tekst": "**Vraag:** wat willen we weten?"
                   },
                   {
-                    "tekst": "Wat meet je bij het **eerste** getal?"
+                    "tekst": "**Voorspel:** wat denken we?"
                   },
                   {
-                    "tekst": "Wat meet je bij het **tweede** getal?"
+                    "tekst": "**Meet** 3 keer. Kies de middelste."
                   },
                   {
-                    "tekst": "Zeg: ik combineer **...** en **...**"
+                    "tekst": "**Reken** met de tabel."
+                  },
+                  {
+                    "tekst": "**Conclusie** met per."
+                  },
+                  {
+                    "tekst": "**Vertel** het de klas."
                   }
-                ]
+                ],
+                "tonen": "alles"
               }
             ],
             [
               {
-                "type": "keuzes",
-                "kolommen": 1,
-                "opties": [
-                  {
-                    "tekst": "In 1 uur fietst hij 18 km.",
-                    "goed": true,
-                    "uitleg": "Goed: voor elk uur 18 km."
-                  },
-                  {
-                    "tekst": "Na 18 km pauze.",
-                    "uitleg": "Denkfout: per gaat niet over pauze."
-                  },
-                  {
-                    "tekst": "18 km in 18 minuten.",
-                    "uitleg": "Denkfout: per uur is 60 minuten."
-                  }
-                ]
+                "type": "tekst",
+                "grootte": "kop",
+                "tekst": "Middelste meting"
+              },
+              {
+                "type": "som",
+                "tekst": "9, 7, 8"
+              },
+              {
+                "type": "som",
+                "tekst": "7, =={{8}}==, 9"
               }
             ]
           ]
@@ -332,9 +126,10 @@
       ]
     },
     {
-      "fase": "samen",
-      "titel": "De douche: 18 liter per 2 minuten",
-      "opdracht": "Welke twee grootheden combineer je? Schrijf ze op.",
+      "fase": "voordoen",
+      "titel": "Hoe snel loopt de meester?",
+      "opdracht": "Kijk en luister. Drie kinderen klokken de tijd.",
+      "notitie": "Meet vooraf 10 meter af in de gang of de klas (5 meter kan ook). Loop 3 keer, schrijf de tijden in het vak en kies de middelste. Reken hardop in de tabel: 'Van 10 naar 100 is ×10, dus mijn tijd ×10.' Conclusie hardop: 'Ik loop 8 seconden per 10 meter. Ik combineer afstand en tijd.'",
       "blokken": [
         {
           "type": "kolommen",
@@ -348,16 +143,13 @@
                 "type": "stappen",
                 "stappen": [
                   {
-                    "tekst": "Lees de zin met **voor elke**."
+                    "tekst": "**Meet** 3 keer. Kies de middelste."
                   },
                   {
-                    "tekst": "Wat meet je bij het **eerste** getal?"
+                    "tekst": "**Reken** met de tabel."
                   },
                   {
-                    "tekst": "Wat meet je bij het **tweede** getal?"
-                  },
-                  {
-                    "tekst": "Zeg: ik combineer **...** en **...**"
+                    "tekst": "**Conclusie** met per."
                   }
                 ]
               }
@@ -365,11 +157,213 @@
             [
               {
                 "type": "schrijfvak",
-                "lijnen": "lijnen"
+                "label": "Tijd 1 · Tijd 2 · Tijd 3 → middelste",
+                "lijnen": "leeg"
+              },
+              {
+                "type": "raster",
+                "kolommen": 5,
+                "blokken": [
+                  {
+                    "type": "tekst",
+                    "grootte": "kop",
+                    "midden": true,
+                    "tekst": "**meter**"
+                  },
+                  {
+                    "type": "som",
+                    "tekst": "10"
+                  },
+                  {
+                    "type": "som",
+                    "tekst": "20"
+                  },
+                  {
+                    "type": "som",
+                    "tekst": "50"
+                  },
+                  {
+                    "type": "som",
+                    "tekst": "100"
+                  },
+                  {
+                    "type": "tekst",
+                    "grootte": "kop",
+                    "midden": true,
+                    "tekst": "**seconden**"
+                  },
+                  {
+                    "type": "schrijfvak",
+                    "lijnen": "leeg"
+                  },
+                  {
+                    "type": "schrijfvak",
+                    "lijnen": "leeg"
+                  },
+                  {
+                    "type": "schrijfvak",
+                    "lijnen": "leeg"
+                  },
+                  {
+                    "type": "schrijfvak",
+                    "lijnen": "leeg"
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "samen",
+      "titel": "De kraan",
+      "opdracht": "Een team vangt 200 ml water op in 10 seconden. Hoeveel is dat per minuut?",
+      "notitie": "1 minuut = 60 seconden. Je mag springen in de tabel: van 10 naar 30 is ×3, van 10 naar 60 is ×6.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "breedtes": [
+            2,
+            3
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "stappen",
+                "stappen": [
+                  {
+                    "tekst": "Zet wat je **weet** in de tabel."
+                  },
+                  {
+                    "tekst": "Hoe kom je bij het **nieuwe** getal? ×2? ×4?"
+                  },
+                  {
+                    "tekst": "Doe **onder** hetzelfde als **boven**."
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "raster",
+                "kolommen": 4,
+                "blokken": [
+                  {
+                    "type": "tekst",
+                    "grootte": "kop",
+                    "midden": true,
+                    "tekst": "**seconden**"
+                  },
+                  {
+                    "type": "som",
+                    "tekst": "10"
+                  },
+                  {
+                    "type": "som",
+                    "tekst": "30"
+                  },
+                  {
+                    "type": "som",
+                    "tekst": "60"
+                  },
+                  {
+                    "type": "tekst",
+                    "grootte": "kop",
+                    "midden": true,
+                    "tekst": "**ml**"
+                  },
+                  {
+                    "type": "som",
+                    "tekst": "200"
+                  },
+                  {
+                    "type": "som",
+                    "tekst": "{{600}}"
+                  },
+                  {
+                    "type": "som",
+                    "tekst": "{{1200}}"
+                  }
+                ]
               },
               {
                 "type": "antwoord",
-                "tekst": "**inhoud** (liter) en **tijd** (minuten)"
+                "tekst": "**1200 ml per minuut**, dat is 1,2 liter per minuut."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "samen",
+      "titel": "Welk pak is voordeliger?",
+      "opdracht": "Pak A: 250 gram voor € 1,50. Pak B: 500 gram voor € 2,50. Kies A, B of C.",
+      "notitie": "Maak de pakken even groot: wat kost 500 gram van pak A? 2 × € 1,50 = € 3. Dat is meer dan € 2,50.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "breedtes": [
+            2,
+            3
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "raster",
+                "kolommen": 3,
+                "blokken": [
+                  {
+                    "type": "tekst",
+                    "grootte": "kop",
+                    "midden": true,
+                    "tekst": "**gram**"
+                  },
+                  {
+                    "type": "som",
+                    "tekst": "250"
+                  },
+                  {
+                    "type": "som",
+                    "tekst": "500"
+                  },
+                  {
+                    "type": "tekst",
+                    "grootte": "kop",
+                    "midden": true,
+                    "tekst": "**euro**"
+                  },
+                  {
+                    "type": "som",
+                    "tekst": "€ 1,50"
+                  },
+                  {
+                    "type": "som",
+                    "tekst": "{{€ 3}}"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "keuzes",
+                "kolommen": 1,
+                "opties": [
+                  {
+                    "tekst": "Pak A",
+                    "uitleg": "Denkfout: A is goedkoper, maar er zit ook minder in."
+                  },
+                  {
+                    "tekst": "Pak B",
+                    "goed": true,
+                    "uitleg": "Goed: 500 g van A kost € 3, van B € 2,50."
+                  },
+                  {
+                    "tekst": "Even duur",
+                    "uitleg": "Denkfout: reken uit wat 500 gram van A kost."
+                  }
+                ]
               }
             ]
           ]
@@ -379,8 +373,51 @@
     {
       "fase": "check",
       "titel": "Laat zien wat je kunt",
-      "opdracht": "Iedereen werkt alleen. Schrijf a, b en c op je wisbordje.",
-      "notitie": "Ongeveer 80% goed: teams starten in deel 2. Wie mist: instructietafel met verf € 10 per liter en snoep € 1 per 100 g (wat kost 200 g? 150 g?).",
+      "opdracht": "Iedereen werkt alleen. Schrijf a en b op je wisbordje.",
+      "notitie": "Ongeveer 80% goed: teams kiezen hun kaart. Wie mist: begin samen met jou aan kaart A.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "kolommen": [
+            [
+              {
+                "type": "tekst",
+                "grootte": "kop",
+                "tekst": "a.  Een team loopt 10 meter in 6 seconden. Hoe lang doen ze over 50 meter?"
+              },
+              {
+                "type": "schrijfvak",
+                "lijnen": "leeg"
+              },
+              {
+                "type": "antwoord",
+                "tekst": "**30 seconden** (×5)"
+              }
+            ],
+            [
+              {
+                "type": "tekst",
+                "grootte": "kop",
+                "tekst": "b.  Je weegt pakken en kijkt naar de prijs. Welke twee grootheden combineer je?"
+              },
+              {
+                "type": "schrijfvak",
+                "lijnen": "leeg"
+              },
+              {
+                "type": "antwoord",
+                "tekst": "**kosten** en **gewicht**"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "instructie",
+      "titel": "Kies je onderzoek",
+      "opdracht": "Elk team kiest één kaart. Eerst de **voorspelling** opschrijven, dan pas meten!",
+      "notitie": "Verdeel zo dat elke kaart minstens 1 keer gekozen wordt. Spreek af: rustig in de gang, water in de emmer, spullen terug.",
       "blokken": [
         {
           "type": "raster",
@@ -389,68 +426,124 @@
             {
               "type": "tekst",
               "grootte": "kop",
-              "tekst": "a.  Pretpark:\n€ 35 per dag"
+              "midden": true,
+              "tekst": "A · Hoe snel zijn wij?"
             },
             {
               "type": "tekst",
               "grootte": "kop",
-              "tekst": "b.  30 km\nper uur"
+              "midden": true,
+              "tekst": "B · Hoeveel water uit de kraan?"
             },
             {
               "type": "tekst",
               "grootte": "kop",
-              "tekst": "c.  Taxi:\n€ 3 per km"
+              "midden": true,
+              "tekst": "C · Wat is voordeliger?"
             },
             {
               "type": "tekst",
-              "grootte": "klein",
-              "tekst": "Welke twee grootheden?"
+              "midden": true,
+              "tekst": "**afstand** en **tijd**\nmeetlint + stopwatch"
             },
             {
               "type": "tekst",
-              "grootte": "klein",
-              "tekst": "Schrijf het korter."
+              "midden": true,
+              "tekst": "**inhoud** en **tijd**\nmaatbeker + stopwatch"
             },
             {
               "type": "tekst",
-              "grootte": "klein",
-              "tekst": "Welke twee grootheden?"
-            },
-            {
-              "type": "schrijfvak",
-              "lijnen": "leeg"
-            },
-            {
-              "type": "schrijfvak",
-              "lijnen": "leeg"
-            },
-            {
-              "type": "schrijfvak",
-              "lijnen": "leeg"
+              "midden": true,
+              "tekst": "**kosten** en **gewicht**\nweegschaal + pakken"
             }
           ]
         },
         {
-          "type": "antwoord",
-          "tekst": "a. **kosten** en **tijd**   ·   b. **30 km/u**   ·   c. **kosten** en **afstand**"
+          "type": "raster",
+          "kolommen": 3,
+          "blokken": [
+            {
+              "type": "label",
+              "tekst": "Meter: doet de proef",
+              "soort": "neutraal"
+            },
+            {
+              "type": "label",
+              "tekst": "Tijdwaarnemer: start en stop",
+              "soort": "neutraal"
+            },
+            {
+              "type": "label",
+              "tekst": "Schrijver: alles in de tabel",
+              "soort": "neutraal"
+            }
+          ]
         }
       ]
     },
     {
       "fase": "zelfstandig",
-      "titel": "Aan de slag in je team",
-      "opdracht": "Boekje deel 2: minimaal opdracht 8 tot en met 14. Daarna 15 en 17. ★ 16 als je snel klaar bent.",
-      "notitie": "Bij 13 en 14 is elke strategie goed: optellen, een keersom of de tabel. Afsluiting (5 min): bespreek de dierenrace. Slak 5 m/u en mens 5 km/u: even snel? Nee, de mens is 1000 keer zo snel. Daarna 'Dit kan ik nu!' invullen.",
+      "titel": "Onderzoek in je team",
+      "opdracht": "Boekje deel 2: jullie onderzoekskaart en daarna de conclusie (blz. 13).",
+      "notitie": "± 20 minuten. Loop rond met de vraag: 'Welke twee grootheden combineren jullie? Zeg je uitkomst eens met per.' Na 15 minuten: 'Nog 5 minuten, begin aan de conclusie.'",
       "blokken": [
         {
-          "type": "som",
-          "tekst": "Kijk goed: ==m/u== of ==km/u==?",
-          "grootte": "groot"
+          "type": "stappen",
+          "stappen": [
+            {
+              "tekst": "**Vraag:** wat willen we weten?"
+            },
+            {
+              "tekst": "**Voorspel:** wat denken we?"
+            },
+            {
+              "tekst": "**Meet** 3 keer. Kies de middelste."
+            },
+            {
+              "tekst": "**Reken** met de tabel."
+            },
+            {
+              "tekst": "**Conclusie** met per."
+            },
+            {
+              "tekst": "**Vertel** het de klas."
+            }
+          ],
+          "tonen": "alles"
         },
         {
           "type": "label",
-          "tekst": "Wissel na elke opdracht van rol!",
+          "tekst": "Eerst voorspellen, dan meten!",
           "soort": "neutraal"
+        }
+      ]
+    },
+    {
+      "fase": "afsluiting",
+      "titel": "Vertel het aan de klas",
+      "opdracht": "Elk team 1 minuut. Wat wilden jullie weten? Hoe hebben jullie gemeten? Wat kwam eruit, **met per**?",
+      "notitie": "Schrijf de uitkomsten van de teams in de vakken. Vraag de klas steeds: welke twee grootheden zijn hier gecombineerd? Vergelijk: wie was het snelst? Welke kraan gaf het meest water? Daarna 'Dit kan ik nu!' invullen in het boekje.",
+      "blokken": [
+        {
+          "type": "raster",
+          "kolommen": 3,
+          "blokken": [
+            {
+              "type": "schrijfvak",
+              "label": "A · afstand en tijd",
+              "lijnen": "lijnen"
+            },
+            {
+              "type": "schrijfvak",
+              "label": "B · inhoud en tijd",
+              "lijnen": "lijnen"
+            },
+            {
+              "type": "schrijfvak",
+              "label": "C · kosten en gewicht",
+              "lijnen": "lijnen"
+            }
+          ]
         }
       ]
     }
