@@ -1,6 +1,6 @@
 {
   "id": "g5-rekenen-robot-algoritme-2",
-  "titel": "De robot programmeren (les 2): kiezen, aanvullen, zelf maken",
+  "titel": "De robot programmeren (les 2): zelf programmeren en twee robots",
   "groep": "5",
   "vak": "Rekenen",
   "methode": "Instruct! 2 groep 5, parkeerweek blok 3 en 4, rijke rekenles 1",
@@ -8,22 +8,24 @@
   "duur": 22,
   "edi": true,
   "gemaakt": "2026-12-14",
-  "samenvatting": "Kiezen welk programma bij de vlag uitkomt, ontbrekende opdrachten aanvullen en zelf een programma maken, ook als de robot een andere kant op kijkt. Daarna deel 2 van het boekje.",
+  "samenvatting": "Aanvullen en zelf programmeren, muren, en twee robots tegelijk laten rijden zonder te botsen. Eindopdracht in de app Twee robots: samen door het grote doolhof.",
   "trefwoorden": [
     "algoritme",
     "programmeren",
     "robot",
     "aanvullen",
-    "richting",
+    "doolhof",
+    "twee robots",
+    "samenwerken",
     "digitale geletterdheid"
   ],
   "lesdoel": "een stappenplan of algoritme uitvoeren",
-  "succescriterium": "kan kiezen en aanvullen welk programma de robot naar de vlag brengt.",
+  "succescriterium": "zelf een programma kan maken, en samen twee robots kan laten rijden zonder dat ze botsen.",
   "lesdoelInHoek": true,
   "paginas": [
     {
       "fase": "lesdoel",
-      "notitie": "Tape-veld nog op de grond? Mooi. Vandaag: kiezen, aanvullen en zelf een programma maken. Daarna deel 2 van het boekje.",
+      "notitie": "Tape-veld nog op de grond? Mooi. Vandaag: aanvullen en zelf programmeren, dan muren en twee robots tegelijk. De eindopdracht doen de tweetallen op een Chromebook: twee robots door een doolhof zonder te botsen.",
       "blokken": [
         {
           "type": "doel"
@@ -74,72 +76,6 @@
               {
                 "type": "antwoord",
                 "tekst": "het **middelste** vakje"
-              }
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "fase": "voordoen",
-      "titel": "Welke rij is goed?",
-      "opdracht": "Kijk en luister.",
-      "notitie": "Hardop: 'Rij A: rijden, rijden: rechtsboven. Rechts: ik kijk naar beneden. Rijden, rijden: rechtsonder. Niet op de vlag, dus fout. Rij B: rechts, rijden, rijden: linksonder. Links: voor de robot is dat ... naar rechts. Rijden: op de vlag! Rij C hoef ik niet meer te proberen.' Teken mee met de pen.",
-      "blokken": [
-        {
-          "type": "kolommen",
-          "breedtes": [
-            2,
-            2,
-            3
-          ],
-          "kolommen": [
-            [
-              {
-                "type": "stappen",
-                "stappen": [
-                  {
-                    "tekst": "**Waar** is de vlag?"
-                  },
-                  {
-                    "tekst": "**Voer** rij A uit met je vinger."
-                  },
-                  {
-                    "tekst": "Op de vlag? **Klaar.** Niet? Probeer de volgende rij."
-                  }
-                ]
-              }
-            ],
-            [
-              {
-                "type": "afbeelding",
-                "bron": "vd1.svg",
-                "alt": "Rooster met vlag onderaan in het midden",
-                "hoogte": 300
-              }
-            ],
-            [
-              {
-                "type": "afbeelding",
-                "bron": "vd1-A.svg",
-                "alt": "Rij A",
-                "hoogte": 75
-              },
-              {
-                "type": "afbeelding",
-                "bron": "vd1-B.svg",
-                "alt": "Rij B",
-                "hoogte": 75
-              },
-              {
-                "type": "afbeelding",
-                "bron": "vd1-C.svg",
-                "alt": "Rij C",
-                "hoogte": 75
-              },
-              {
-                "type": "antwoord",
-                "tekst": "Rij **B**"
               }
             ]
           ]
@@ -415,80 +351,42 @@
       ]
     },
     {
-      "fase": "samen",
-      "titel": "Pas op: niet van het bord!",
-      "opdracht": "Welke rij brengt de robot naar de vlag? Kies A, B of C.",
-      "notitie": "Bespreek rij C: na 2 keer rechts draaien kijkt de robot naar links. Dan rijdt hij van het bord. Dat kan niet.",
+      "fase": "instructie",
+      "titel": "Pas op: muren!",
+      "opdracht": "De **grijze vakjes** zijn muren. De robot kan er niet doorheen.",
+      "notitie": "Voer het programma hardop uit: 'Tel 1: rijden. Tel 2: rijden. Tel 3: rijden... maar daar is een muur. Bonk!' Een programma met een bonk is fout. Het bord is nu groter: 4 bij 4.",
       "blokken": [
         {
           "type": "kolommen",
           "breedtes": [
             2,
-            3,
-            2
+            3
           ],
           "kolommen": [
             [
               {
-                "type": "stappen",
-                "stappen": [
-                  {
-                    "tekst": "**Waar** is de vlag?"
-                  },
-                  {
-                    "tekst": "**Voer** rij A uit met je vinger."
-                  },
-                  {
-                    "tekst": "Op de vlag? **Klaar.** Niet? Probeer de volgende rij."
-                  }
-                ]
+                "type": "afbeelding",
+                "bron": "muur-b.svg",
+                "alt": "Een rooster van 4 bij 4 met grijze muren. De robot kijkt naar beneden.",
+                "hoogte": 380
               }
             ],
             [
               {
                 "type": "afbeelding",
-                "bron": "s3.svg",
-                "alt": "Vlag in het midden",
-                "hoogte": 260
+                "bron": "prog-muur-b.svg",
+                "alt": "rijden, rijden, rijden",
+                "hoogte": 90
               },
               {
-                "type": "afbeelding",
-                "bron": "s3-A.svg",
-                "alt": "Rij A",
-                "hoogte": 58
+                "type": "tekst",
+                "grootte": "kop",
+                "tekst": "Op tel 3: **bonk!**"
               },
               {
-                "type": "afbeelding",
-                "bron": "s3-B.svg",
-                "alt": "Rij B",
-                "hoogte": 58
-              },
-              {
-                "type": "afbeelding",
-                "bron": "s3-C.svg",
-                "alt": "Rij C",
-                "hoogte": 58
-              }
-            ],
-            [
-              {
-                "type": "keuzes",
-                "kolommen": 1,
-                "opties": [
-                  {
-                    "tekst": "A",
-                    "uitleg": "Komt onderaan in het midden: 1 keer te veel gereden."
-                  },
-                  {
-                    "tekst": "B",
-                    "goed": true,
-                    "uitleg": "Goed: 'zelfde richting' doet niets."
-                  },
-                  {
-                    "tekst": "C",
-                    "uitleg": "Valt van het bord: na 2 keer rechts kijkt de robot naar links."
-                  }
-                ]
+                "type": "schrijfvak",
+                "label": "Wat moet het wel zijn?",
+                "lijnen": "leeg"
               }
             ]
           ]
@@ -497,8 +395,9 @@
     },
     {
       "fase": "samen",
-      "titel": "Programmeer zelf",
-      "opdracht": "Teken het programma op je wisbordje.",
+      "titel": "Door het doolhof",
+      "opdracht": "Teken het programma op je wisbordje. Pas op voor de muren!",
+      "notitie": "Er zijn twee korte routes van 8 opdrachten. Laat beide zien. Wie heeft een andere, langere route? Ook goed, als hij niet bonkt.",
       "blokken": [
         {
           "type": "kolommen",
@@ -527,9 +426,9 @@
             [
               {
                 "type": "afbeelding",
-                "bron": "s4.svg",
-                "alt": "Vlag linksonder",
-                "hoogte": 300
+                "bron": "muur-a.svg",
+                "alt": "Doolhof van 4 bij 4, vlag rechtsonder",
+                "hoogte": 340
               }
             ],
             [
@@ -542,9 +441,205 @@
                 "blokken": [
                   {
                     "type": "afbeelding",
-                    "bron": "ant-s4.svg",
-                    "alt": "rechts, rijden, rijden",
-                    "hoogte": 70
+                    "bron": "ant-muur-a1.svg",
+                    "alt": "rijden, rijden, rechts, rijden, rijden, rijden, links, rijden",
+                    "hoogte": 56
+                  },
+                  {
+                    "type": "tekst",
+                    "tekst": "of"
+                  },
+                  {
+                    "type": "afbeelding",
+                    "bron": "ant-muur-a2.svg",
+                    "alt": "rechts, rijden, rijden, rijden, links, rijden, rijden, rijden",
+                    "hoogte": 56
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "instructie",
+      "titel": "Twee robots tegelijk",
+      "opdracht": "Bij elke **tel** doen **allebei** de robots hun volgende opdracht. Met = wacht een robot 1 tel.",
+      "notitie": "Doe het voor in het tape-veld met twee kinderen: één rood, één geel. De klas telt hardop. Botsen = op hetzelfde vakje komen, of door elkaar heen lopen. Het symbool = heet nog steeds 'blijf in dezelfde richting', maar bij twee robots gebruik je het om te wachten.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "breedtes": [
+            2,
+            3
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "afbeelding",
+                "bron": "bots.svg",
+                "alt": "Rode robot links, gele robot boven, met hun eigen vlag",
+                "hoogte": 360
+              }
+            ],
+            [
+              {
+                "type": "afbeelding",
+                "bron": "tl-bots.svg",
+                "alt": "Tijdlijn. Rood: rijden, rijden, rijden. Geel: wachten, rijden, rijden.",
+                "hoogte": 200
+              },
+              {
+                "type": "label",
+                "tekst": "zelfde vakje = botsing",
+                "soort": "fout"
+              },
+              {
+                "type": "label",
+                "tekst": "door elkaar heen = botsing",
+                "soort": "fout"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "voordoen",
+      "titel": "Botsen ze?",
+      "opdracht": "Kijk en luister. Ik tel hardop.",
+      "notitie": "Schuif met de pen of twee magneten. 'Tel 1: rood rijdt naar het tweede vakje. Geel wacht. Tel 2: rood rijdt naar het derde vakje… en geel rijdt naar beneden, naar hetzelfde vakje! Botsing op tel 2.' Vraag: wie had er moeten wachten?",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "breedtes": [
+            2,
+            2,
+            3
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "stappen",
+                "stappen": [
+                  {
+                    "tekst": "**Zet** beide robots neer."
+                  },
+                  {
+                    "tekst": "**Tel 1:** allebei hun eerste opdracht, tegelijk."
+                  },
+                  {
+                    "tekst": "**Zelfde vakje** of door elkaar heen? **Botsing!**"
+                  },
+                  {
+                    "tekst": "Nee? Volgende **tel**."
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "afbeelding",
+                "bron": "bots.svg",
+                "alt": "Rode en gele robot",
+                "hoogte": 320
+              }
+            ],
+            [
+              {
+                "type": "afbeelding",
+                "bron": "tl-bots.svg",
+                "alt": "Rood: rijden, rijden, rijden. Geel: wachten, rijden, rijden.",
+                "hoogte": 180
+              },
+              {
+                "type": "antwoord",
+                "blokken": [
+                  {
+                    "type": "tekst",
+                    "grootte": "groot",
+                    "tekst": "**Botsing op tel 2!**"
+                  },
+                  {
+                    "type": "tekst",
+                    "tekst": "Rij 2, derde vakje."
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "fase": "samen",
+      "titel": "Los het op!",
+      "opdracht": "Verander één programma, zodat ze niet botsen. Teken het op je wisbordje.",
+      "notitie": "Er zijn meer goede oplossingen. Laat tweetallen hun oplossing laten zien en test ze samen: tel hardop.",
+      "blokken": [
+        {
+          "type": "kolommen",
+          "breedtes": [
+            2,
+            2,
+            3
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "stappen",
+                "stappen": [
+                  {
+                    "tekst": "**Zet** beide robots neer."
+                  },
+                  {
+                    "tekst": "**Tel 1:** allebei hun eerste opdracht, tegelijk."
+                  },
+                  {
+                    "tekst": "**Zelfde vakje** of door elkaar heen? **Botsing!**"
+                  },
+                  {
+                    "tekst": "Nee? Volgende **tel**."
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "afbeelding",
+                "bron": "bots.svg",
+                "alt": "Rode en gele robot",
+                "hoogte": 320
+              }
+            ],
+            [
+              {
+                "type": "schrijfvak",
+                "lijnen": "leeg"
+              },
+              {
+                "type": "antwoord",
+                "blokken": [
+                  {
+                    "type": "tekst",
+                    "tekst": "Bijvoorbeeld: rood wacht eerst"
+                  },
+                  {
+                    "type": "afbeelding",
+                    "bron": "tl-opl1.svg",
+                    "alt": "Rood: wachten, rijden, rijden, rijden. Geel: wachten, rijden, rijden.",
+                    "hoogte": 120
+                  },
+                  {
+                    "type": "tekst",
+                    "tekst": "of geel wacht helemaal niet"
+                  },
+                  {
+                    "type": "afbeelding",
+                    "bron": "tl-opl3.svg",
+                    "alt": "Rood: rijden, rijden, rijden. Geel: rijden, rijden.",
+                    "hoogte": 120
                   }
                 ]
               }
@@ -556,8 +651,8 @@
     {
       "fase": "check",
       "titel": "Laat zien wat je kunt",
-      "opdracht": "Iedereen werkt alleen. Teken bij a de twee ontbrekende opdrachten. Teken bij b een programma.",
-      "notitie": "Ongeveer 80% goed: tweetallen starten in deel 2. Wie mist: 5 minuten in het tape-veld. Bij b zijn meer routes goed, bijvoorbeeld rechts, rijden, rijden, links, rijden, rijden.",
+      "opdracht": "Iedereen werkt alleen. Schrijf bij a de twee opdrachten. Schrijf bij b: botsen ze? Op welke tel?",
+      "notitie": "Ongeveer 80% goed: tweetallen starten. Wie mist: 5 minuten in het tape-veld met twee robots (verlengde instructie). Oplossing bij b: rood begint met = (dan 4 keer rijden), of geel wacht 1 tel.",
       "blokken": [
         {
           "type": "kolommen",
@@ -572,13 +667,13 @@
                 "type": "afbeelding",
                 "bron": "ca.svg",
                 "alt": "Vlag linksonder",
-                "hoogte": 240
+                "hoogte": 190
               },
               {
                 "type": "afbeelding",
                 "bron": "prog-ca.svg",
                 "alt": "rijden, rechts, rijden, twee lege vakjes, rijden",
-                "hoogte": 70
+                "hoogte": 60
               },
               {
                 "type": "antwoord",
@@ -587,7 +682,7 @@
                     "type": "afbeelding",
                     "bron": "ant-ca.svg",
                     "alt": "rijden, rechts",
-                    "hoogte": 60
+                    "hoogte": 56
                   }
                 ]
               }
@@ -596,32 +691,23 @@
               {
                 "type": "tekst",
                 "grootte": "kop",
-                "tekst": "b.  Programmeer zelf"
+                "tekst": "b.  Botsen ze?"
               },
               {
                 "type": "afbeelding",
-                "bron": "cb.svg",
-                "alt": "Vlag rechtsonder",
-                "hoogte": 240
+                "bron": "kruis.svg",
+                "alt": "Kruispunt: rood van links, geel van boven",
+                "hoogte": 190
               },
               {
-                "type": "schrijfvak",
-                "lijnen": "leeg"
+                "type": "afbeelding",
+                "bron": "tl-kruis.svg",
+                "alt": "Rood en geel: vier keer rijden",
+                "hoogte": 95
               },
               {
                 "type": "antwoord",
-                "blokken": [
-                  {
-                    "type": "tekst",
-                    "tekst": "bijvoorbeeld:"
-                  },
-                  {
-                    "type": "afbeelding",
-                    "bron": "ant-cb.svg",
-                    "alt": "rijden, rijden, rechts, rijden, rijden",
-                    "hoogte": 60
-                  }
-                ]
+                "tekst": "**Ja, op tel 2**, in het midden. Laat één robot eerst wachten met =."
               }
             ]
           ]
@@ -630,20 +716,43 @@
     },
     {
       "fase": "zelfstandig",
-      "titel": "Aan de slag met je maatje",
-      "opdracht": "Boekje deel 2: minimaal opdracht 9, 10, 11 en 13. Daarna 14 en 15. ★ 12 als je snel klaar bent.",
-      "notitie": "Opdracht 16 ruilen: tweetal 1 met 2, 3 met 4. Afsluiting (5 min): tweetallen testen elkaars opdracht 16. Bespreek de kapotte robot: 3 keer rechts draaien = 1 keer links. Daarna 'Dit kan ik nu!' invullen.",
+      "titel": "Eindopdracht: het grote doolhof",
+      "opdracht": "Boekje opdracht 10, 11, 12, 14 en 15. Dan op de Chromebook: **Twee robots**, level 1 t/m 6.",
+      "notitie": "Ieder kind bestuurt één robot. Eerst plannen in het boekje (opdracht 16), dan testen in de app. ★ 13, 17 en 18 voor wie op een Chromebook wacht. Afsluiting (3 min): één tweetal laat level 6 zien. Wie ging eerst? Hoe wist de ander hoe lang hij moest wachten? Daarna 'Dit kan ik nu!'.",
       "blokken": [
         {
-          "type": "tekst",
-          "grootte": "kop",
-          "midden": true,
-          "tekst": "Kijkt de robot naar ==boven== of ==beneden==? Draai mee!"
-        },
-        {
-          "type": "label",
-          "tekst": "Wissel na elke opdracht van rol!",
-          "soort": "neutraal"
+          "type": "kolommen",
+          "breedtes": [
+            3,
+            2
+          ],
+          "kolommen": [
+            [
+              {
+                "type": "afbeelding",
+                "bron": "eind.svg",
+                "alt": "Het grote doolhof: rood begint linksboven, geel rechtsboven",
+                "hoogte": 360
+              }
+            ],
+            [
+              {
+                "type": "afbeelding",
+                "bron": "qr-app.svg",
+                "alt": "QR-code naar de app Twee robots",
+                "hoogte": 200
+              },
+              {
+                "type": "tekst",
+                "grootte": "klein",
+                "tekst": "amarks-lang.github.io/bord-repo/apps/twee-robots.html"
+              },
+              {
+                "type": "tekst",
+                "tekst": "**Spreek eerst af:** wie gaat eerst? Waar wacht de ander?"
+              }
+            ]
+          ]
         }
       ]
     }

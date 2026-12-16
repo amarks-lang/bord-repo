@@ -22,7 +22,7 @@
     },
     {
       "id": "g5-rekenen-robot-algoritme-2",
-      "titel": "De robot programmeren (les 2): kiezen, aanvullen, zelf maken",
+      "titel": "De robot programmeren (les 2): zelf programmeren en twee robots",
       "groep": "5",
       "vak": "Rekenen",
       "methode": "Instruct! 2 groep 5, parkeerweek blok 3 en 4, rijke rekenles 1",
@@ -30,13 +30,15 @@
       "duur": 22,
       "edi": true,
       "gemaakt": "2026-12-14",
-      "samenvatting": "Kiezen welk programma bij de vlag uitkomt, ontbrekende opdrachten aanvullen en zelf een programma maken, ook als de robot een andere kant op kijkt. Daarna deel 2 van het boekje.",
+      "samenvatting": "Aanvullen en zelf programmeren, muren, en twee robots tegelijk laten rijden zonder te botsen. Eindopdracht in de app Twee robots: samen door het grote doolhof.",
       "trefwoorden": [
         "algoritme",
         "programmeren",
         "robot",
         "aanvullen",
-        "richting",
+        "doolhof",
+        "twee robots",
+        "samenwerken",
         "digitale geletterdheid"
       ]
     },

@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twee robots · het doolhof</title>
+<style>
+  :root {
+    --roest:#9e3a16; --oranje:#d86313; --geel:#f3aa19; --groen:#6fa32e; --lime:#b3be11;
+    --inkt:#173141; --grijs:#e9e6e2; --papier:#fbf8f4;
+    --rood-robot:#c0392b; --geel-robot:#e0a000;
+  }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; }
+  body { font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; background:var(--papier); color:var(--inkt);
+         display:flex; flex-direction:column; -webkit-user-select:none; user-select:none; touch-action:manipulation; }
+  .band { display:flex; height:6px; } .band div { flex:1; }
+  header { display:flex; align-items:center; gap:14px; padding:8px 16px; flex-wrap:wrap; }
+  header h1 { font-size:22px; margin:0; color:var(--roest); }
+  .levels { display:flex; gap:6px; margin-left:auto; flex-wrap:wrap; }
+  .levels button { min-width:44px; height:40px; border-radius:10px; border:2px solid #d8d2cb; background:#fff; font-size:17px; font-weight:700; color:var(--inkt); cursor:pointer; }
+  .levels button.actief { background:var(--roest); color:#fff; border-color:var(--roest); }
+  .levels button.klaar::after { content:" ✓"; color:var(--groen); }
+  .levels button.actief.klaar::after { color:#fff; }
+  main { flex:1; display:grid; grid-template-columns: minmax(0,1.15fr) minmax(330px,1fr); gap:14px; padding:0 16px; min-height:0; }
+  .bordvak { display:flex; align-items:center; justify-content:center; min-height:0; background:#fff; border-radius:16px; border:2px solid #eee; padding:10px; position:relative; }
+  #bord { width:100%; height:100%; max-height:58vh; }
+  .zij { display:flex; flex-direction:column; gap:10px; min-height:0; }
+  .kaart { background:#fff; border-radius:16px; border:2px solid #eee; padding:12px 14px; }
+  .kaart h2 { margin:0 0 4px; font-size:20px; color:var(--roest); }
+  .kaart p { margin:0; font-size:16px; line-height:1.35; }
+  .tip { margin-top:6px; font-size:14px; color:#7a5a00; background:#fdf3e0; border-radius:8px; padding:6px 10px; display:none; }
+  .tipknop { margin-top:6px; font-size:13px; border:none; background:none; color:var(--oranje); cursor:pointer; padding:0; text-decoration:underline; }
+  .wie { display:flex; gap:8px; }
+  .wie button { flex:1; height:46px; border-radius:12px; border:3px solid transparent; font-size:16px; font-weight:700; cursor:pointer; background:#f3f0ec; color:var(--inkt); display:flex; align-items:center; justify-content:center; gap:8px; }
+  .wie button.A.actief { border-color:var(--rood-robot); background:#fbe3df; }
+  .wie button.B.actief { border-color:var(--geel-robot); background:#fdf0cf; }
+  .stip { width:16px; height:16px; border-radius:50%; display:inline-block; }
+  .cmds { display:grid; grid-template-columns: repeat(4,1fr); gap:8px; }
+  .cmds button { height:78px; border-radius:14px; border:2px solid #e2ddd6; background:#fff; cursor:pointer; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; font-size:12px; color:#555; }
+  .cmds button:active { transform:scale(.96); }
+  .rij { display:flex; gap:8px; }
+  .rij button { flex:1; height:46px; border-radius:12px; border:2px solid #e2ddd6; background:#fff; font-size:15px; font-weight:600; cursor:pointer; color:var(--inkt); }
+  .rij button.start { background:var(--groen); border-color:var(--groen); color:#fff; font-size:18px; }
+  .rij button:disabled, .cmds button:disabled { opacity:.4; cursor:default; }
+  #melding { min-height:48px; border-radius:12px; padding:10px 14px; font-size:17px; font-weight:600; display:flex; align-items:center; gap:10px; background:#f3f0ec; }
+  #melding.goed { background:#e6f2da; color:#35571a; }
+  #melding.fout { background:#fbe3df; color:#8a2416; }
+  #melding button { margin-left:auto; height:38px; border-radius:10px; border:none; background:var(--groen); color:#fff; font-weight:700; font-size:15px; padding:0 14px; cursor:pointer; }
+  .tijdlijn { margin:10px 16px 12px; background:#fff; border-radius:16px; border:2px solid #eee; padding:8px 10px; overflow-x:auto; }
+  .tl { display:grid; gap:4px; align-items:center; justify-content:start; }
+  .tl .kop { font-size:12px; color:#999; text-align:center; height:16px; }
+  .tl .kop.nu { color:var(--roest); font-weight:700; }
+  .tl .naam { font-size:14px; font-weight:700; height:46px; display:flex; align-items:center; gap:6px; padding:0 8px; border-radius:10px; cursor:pointer; white-space:nowrap; border:3px solid transparent; }
+  .tl .naam.actief.A { border-color:var(--rood-robot); background:#fbe3df; }
+  .tl .naam.actief.B { border-color:var(--geel-robot); background:#fdf0cf; }
+  .tl .cel { width:46px; height:46px; border-radius:10px; background:#f6f3ef; display:flex; align-items:center; justify-content:center; cursor:pointer; position:relative; }
+  .tl .cel.leeg { background:transparent; border:2px dashed #ddd; cursor:default; }
+  .tl .cel.volgende { border-color:#aaa; }
+  .tl .cel.nu { outline:3px solid var(--roest); outline-offset:1px; }
+  .tl .cel.gedaan { opacity:.45; }
+  .tl .cel:not(.leeg):hover::after { content:"×"; position:absolute; top:-6px; right:-4px; background:#8a2416; color:#fff; border-radius:50%; width:16px; height:16px; font-size:12px; line-height:16px; text-align:center; }
+  .robot { transition: transform .45s ease-in-out; }
+  .schud { animation: schud .35s 2; }
+  @keyframes schud { 0%,100%{ translate:0 0 } 25%{ translate:-6px 0 } 75%{ translate:6px 0 } }
+  .boem { font-size:60px; }
+  @media (max-width: 900px) { main { grid-template-columns:1fr; } #bord { max-height:45vh; } }
+</style>
+</head>
+<body>
+<div class="band"><div style="background:#9e3a16"></div><div style="background:#d86313"></div><div style="background:#f3aa19"></div><div style="background:#6fa32e"></div><div style="background:#b3be11"></div></div>
+<header>
+  <h1>Twee robots</h1>
+  <div class="levels" id="levels"></div>
+</header>
+<main>
+  <div class="bordvak"><svg id="bord"></svg></div>
+  <div class="zij">
+    <div class="kaart"><h2 id="lvnaam"></h2><p id="lvuitleg"></p><button class="tipknop" id="tipknop">Tip</button><div class="tip" id="tip"></div></div>
+    <div class="wie" id="wie"></div>
+    <div class="cmds" id="cmds"></div>
+    <div class="rij">
+      <button id="weg">⌫ Laatste weg</button>
+      <button id="wis">Alles wissen</button>
+    </div>
+    <div class="rij">
+      <button class="start" id="start">▶ Start</button>
+      <button id="tel">1 tel</button>
+      <button id="terug">⟲ Terug</button>
+    </div>
+    <div id="melding"></div>
+  </div>
+</main>
+<div class="tijdlijn"><div class="tl" id="tl"></div></div>
+
+<script>
+const LEVELS = [{"naam": "Om de muur heen", "tip": "Zet je vinger op de robot en loop de route eerst met je vinger.", "uitleg": "De grijze vakjes zijn muren. Daar kan de robot niet doorheen. Breng de rode robot naar zijn vlag.", "kaart": ["A.#.", "#...", "#.#.", "...a"], "richting": {"A": "E"}}, {"naam": "Het kleine doolhof", "tip": "Lukt het niet in één keer? Druk op 1 tel en kijk stap voor stap waar het misgaat.", "uitleg": "Een echt doolhof! Zoek de weg naar de vlag.", "kaart": ["A.#..", "#.#.#", "#....", "###.#", "a...."], "richting": {"A": "E"}}, {"naam": "Twee tegelijk", "tip": "De gele robot doet het spiegelbeeld: waar rood naar rechts draait, draait geel naar links.", "uitleg": "Nu zijn er twee robots. Ieder programmeert er één. Bij elke tel doen ze allebei hun volgende opdracht, tegelijk.", "kaart": ["A..#..B", "##.#.##", "a..#..b"], "richting": {"A": "E", "B": "W"}}, {"naam": "Het kruispunt", "tip": "Laat één robot eerst 1 tel wachten met =.", "uitleg": "De robots komen elkaar tegen op het kruispunt. Zorg dat ze niet botsen! Tip: met = wacht een robot 1 tel.", "kaart": ["##B##", "##.##", "A...a", "##.##", "##b##"], "richting": {"A": "E", "B": "S"}}, {"naam": "Tegen elkaar in", "tip": "Eén robot rijdt het zijpaadje in en wacht daar tot de ander voorbij is.", "uitleg": "Eén smalle gang en de robots moeten langs elkaar heen. Gebruik het zijpaadje om uit te wijken.", "kaart": ["###.###", "bA...Ba", "#######"], "richting": {"A": "E", "B": "W"}}, {"naam": "Het grote doolhof", "tip": "Spreek eerst af: wie gaat eerst? De ander wacht in het middelste paadje.", "uitleg": "De eindopdracht! Rood moet naar rechtsonder, geel naar linksonder. Ze moeten langs elkaar. Botsen mag niet!", "kaart": ["A.#.#.B", "..#.#..", ".......", "..#.#..", "b.#.#.a"], "richting": {"A": "E", "B": "W"}}];
+const DIRS = {E:[0,1], S:[1,0], W:[0,-1], N:[-1,0]};
+const ORD = ["E","S","W","N"];
+const ANG = {E:0, S:90, W:180, N:270};
+const KLEUR = {A:{lijf:"#f6d5cf", rand:"#c0392b", naam:"Rode robot"}, B:{lijf:"#fde9b8", rand:"#e0a000", naam:"Gele robot"}};
+const MAX = 24, CEL = 100, VERTRAGING = 650;
+
+function icoon(c, s=34){
+  if(c==="R") return `<svg width="${s}" height="${s}" viewBox="0 0 30 30"><path d="M6 20 A9 9 0 1 1 23 13" fill="none" stroke="#d86313" stroke-width="3.5" stroke-linecap="round"/><path d="M18 11 L24 15 L26 8" fill="none" stroke="#d86313" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+  if(c==="L") return `<svg width="${s}" height="${s}" viewBox="0 0 30 30"><g transform="translate(30 0) scale(-1 1)"><path d="M6 20 A9 9 0 1 1 23 13" fill="none" stroke="#6fa32e" stroke-width="3.5" stroke-linecap="round"/><path d="M18 11 L24 15 L26 8" fill="none" stroke="#6fa32e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g></svg>`;
+  if(c==="=") return `<svg width="${s}" height="${s}" viewBox="0 0 30 30"><circle cx="15" cy="15" r="12" fill="#fff" stroke="#f3aa19" stroke-width="3"/><line x1="9" y1="12" x2="21" y2="12" stroke="#5a3b00" stroke-width="3" stroke-linecap="round"/><line x1="9" y1="18" x2="21" y2="18" stroke="#5a3b00" stroke-width="3" stroke-linecap="round"/></svg>`;
+  let sp=""; for(let a=0;a<8;a++){ const x=15+9*Math.cos(a*.785), y=15+9*Math.sin(a*.785); sp+=`<line x1="15" y1="15" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="#fff" stroke-width="1.6"/>`; }
+  return `<svg width="${s}" height="${s}" viewBox="0 0 30 30"><circle cx="15" cy="15" r="13" fill="#444"/><circle cx="15" cy="15" r="9.5" fill="#777"/>${sp}<circle cx="15" cy="15" r="3.2" fill="#444"/></svg>`;
+}
+const CMD_TEKST = {R:"draai rechts", L:"draai links", "=":"zelfde richting<br>(1 tel wachten)", F:"1 vakje vooruit"};
+
+// ---------- toestand ----------
+let lvIdx = 0, lv, kaart, start, vlag, robots, progs = {A:[], B:[]}, actief = "A";
+let tel = 0, bezig = false, klaar = false, timer = null, hoek = {};
+let opgelost = new Set();
+try { opgelost = new Set(JSON.parse(localStorage.getItem("tweeRobots.klaar") || "[]")); } catch(e) {}
+
+function laad(i){
+  stop(); lvIdx = i; lv = LEVELS[i]; kaart = lv.kaart;
+  start = {}; vlag = {};
+  kaart.forEach((row,r)=>[...row].forEach((ch,c)=>{
+    if(ch==="A"||ch==="B") start[ch] = {r, c, d: lv.richting[ch]};
+    if(ch==="a"||ch==="b") vlag[ch.toUpperCase()] = {r, c};
+  }));
+  robots = Object.keys(start).sort();
+  progs = {A:[], B:[]}; actief = "A";
+  document.getElementById("lvnaam").textContent = `Level ${i+1} · ${lv.naam}`;
+  document.getElementById("lvuitleg").textContent = lv.uitleg;
+  const tip = document.getElementById("tip"); tip.textContent = lv.tip || ""; tip.style.display = "none";
+  document.getElementById("tipknop").style.display = lv.tip ? "" : "none";
+  tekenLevels(); tekenWie(); terug();
+  melding(robots.length === 2 ? "Elk kind programmeert één robot. Kies hierboven welke robot jij doet." : "Tik op de knoppen om het programma te maken.");
+}
+function blok(r,c){ return r<0 || c<0 || r>=kaart.length || c>=kaart[0].length || kaart[r][c]==="#"; }
+
+// ---------- tekenen ----------
+function tekenLevels(){
+  const el = document.getElementById("levels"); el.innerHTML = "";
+  LEVELS.forEach((l,i)=>{
+    const b = document.createElement("button"); b.textContent = i+1; b.title = l.naam;
+    if(i===lvIdx) b.classList.add("actief"); if(opgelost.has(l.naam)) b.classList.add("klaar");
+    b.onclick = ()=> { if(!bezig) laad(i); }; el.appendChild(b);
+  });
+}
+function tekenWie(){
+  const el = document.getElementById("wie"); el.innerHTML = "";
+  if(robots.length < 2){ el.style.display = "none"; return; }
+  el.style.display = "";
+  robots.forEach(k=>{
+    const b = document.createElement("button"); b.className = k + (k===actief ? " actief":"");
+    b.innerHTML = `<span class="stip" style="background:${KLEUR[k].rand}"></span>${KLEUR[k].naam}`;
+    b.onclick = ()=>{ actief = k; tekenWie(); tekenTijdlijn(); }; el.appendChild(b);
+  });
+}
+function robotSvg(k){
+  const h = 40, kl = KLEUR[k];
+  return `<g class="robot" id="robot${k}"><g class="lijf">
+    <rect x="${-h*.62}" y="${-h*.62}" width="${h*1.24}" height="${h*1.24}" rx="${h*.2}" fill="${kl.lijf}" stroke="${kl.rand}" stroke-width="4"/>
+    <polygon points="${h*.62},${-h*.38} ${h*.98},0 ${h*.62},${h*.38}" fill="#d86313"/>
+    <circle cx="${h*.25}" cy="${-h*.25}" r="${h*.12}" fill="#333"/><circle cx="${h*.25}" cy="${h*.25}" r="${h*.12}" fill="#333"/>
+    <rect x="${-h*.45}" y="${-h*.3}" width="${h*.25}" height="${h*.6}" rx="3" fill="${kl.rand}"/></g></g>`;
+}
+function vlagSvg(k, r, c){
+  const x = c*CEL+CEL/2, y = r*CEL+CEL/2, kl = KLEUR[k].rand;
+  return `<g transform="translate(${x} ${y})" opacity=".95"><circle r="38" fill="${kl}" opacity=".13"/><line x1="-16" y1="30" x2="-16" y2="-30" stroke="#333" stroke-width="4"/><path d="M-16 -30 L24 -18 L-16 -6 Z" fill="${kl}" stroke="#333" stroke-width="2"/></g>`;
+}
+function tekenBord(){
+  const n = kaart.length, m = kaart[0].length, W = m*CEL, H = n*CEL;
+  const svg = document.getElementById("bord");
+  svg.setAttribute("viewBox", `-6 -6 ${W+12} ${H+12}`);
+  let s = "";
+  for(let r=0;r<n;r++) for(let c=0;c<m;c++){
+    const x=c*CEL, y=r*CEL;
+    if(kaart[r][c]==="#") s += `<rect x="${x}" y="${y}" width="${CEL}" height="${CEL}" fill="#8f8a84"/><path d="M${x} ${y+33}h${CEL}M${x} ${y+66}h${CEL}M${x+50} ${y}v33M${x+25} ${y+33}v33M${x+75} ${y+33}v33M${x+50} ${y+66}v34" stroke="#76716b" stroke-width="3"/>`;
+    else s += `<rect x="${x}" y="${y}" width="${CEL}" height="${CEL}" fill="${(r+c)%2 ? "#fff" : "#fdf6ea"}"/>`;
+  }
+  for(let r=0;r<=n;r++) s += `<line x1="0" y1="${r*CEL}" x2="${W}" y2="${r*CEL}" stroke="#bbb" stroke-width="2"/>`;
+  for(let c=0;c<=m;c++) s += `<line x1="${c*CEL}" y1="0" x2="${c*CEL}" y2="${H}" stroke="#bbb" stroke-width="2"/>`;
+  s += `<rect x="0" y="0" width="${W}" height="${H}" fill="none" stroke="#555" stroke-width="5" rx="4"/>`;
+  robots.forEach(k=> s += vlagSvg(k, vlag[k].r, vlag[k].c));
+  s += `<g id="spoor"></g>`;
+  robots.forEach(k=> s += robotSvg(k));
+  s += `<g id="effect"></g>`;
+  svg.innerHTML = s;
+  robots.forEach(k=> zet(k, true));
+}
+function zet(k, direct){
+  const el = document.getElementById("robot"+k), st = robotsStaat[k];
+  if(direct) el.style.transition = "none";
+  el.style.transform = `translate(${st.c*CEL+CEL/2}px, ${st.r*CEL+CEL/2}px) rotate(${hoek[k]}deg)`;
+  if(direct){ el.getBoundingClientRect(); el.style.transition = ""; }
+}
+function boem(r, c, tekst){
+  const x = c*CEL+CEL/2, y = r*CEL+CEL/2;
+  document.getElementById("effect").innerHTML = `<text class="boem" x="${x}" y="${y+20}" text-anchor="middle">💥</text>` + (tekst? `<text x="${x}" y="${y-38}" text-anchor="middle" font-size="22" font-weight="700" fill="#8a2416">${tekst}</text>`:"");
+}
+function tekenTijdlijn(){
+  const el = document.getElementById("tl");
+  const lengte = Math.max(...robots.map(k=>progs[k].length));
+  const kolommen = Math.min(MAX, Math.max(lengte + 1, 10));
+  el.style.gridTemplateColumns = `max-content repeat(${kolommen}, 46px)`;
+  let h = `<div class="kop" style="text-align:left;padding-left:8px">tel</div>`;
+  for(let t=0;t<kolommen;t++) h += `<div class="kop ${bezig||klaar||tel>0 ? (t===tel-1?"nu":"") : ""}">${t+1}</div>`;
+  robots.forEach(k=>{
+    h += `<div class="naam ${k} ${k===actief?"actief":""}" data-wie="${k}"><span class="stip" style="background:${KLEUR[k].rand}"></span>${KLEUR[k].naam}</div>`;
+    for(let t=0;t<kolommen;t++){
+      const c = progs[k][t];
+      if(c){
+        let kl = "cel"; if(tel>0 && t===tel-1) kl += " nu"; else if(t < tel-1) kl += " gedaan";
+        h += `<div class="${kl}" data-wie="${k}" data-t="${t}" title="tik om weg te halen">${icoon(c, 34)}</div>`;
+      } else {
+        h += `<div class="cel leeg ${t===progs[k].length && k===actief ? "volgende":""}"></div>`;
+      }
+    }
+  });
+  el.innerHTML = h;
+  el.querySelectorAll(".naam").forEach(n=> n.onclick = ()=>{ if(robots.length>1){ actief = n.dataset.wie; tekenWie(); tekenTijdlijn(); } });
+  el.querySelectorAll(".cel:not(.leeg)").forEach(n=> n.onclick = ()=>{
+    if(bezig) return; terugStil();
+    progs[n.dataset.wie].splice(+n.dataset.t, 1); tekenTijdlijn();
+  });
+}
+function melding(tekst, soort="", knop=null){
+  const el = document.getElementById("melding"); el.className = soort; el.innerHTML = `<span>${tekst}</span>`;
+  if(knop){ const b = document.createElement("button"); b.textContent = knop.tekst; b.onclick = knop.doe; el.appendChild(b); }
+}
+
+// ---------- knoppen ----------
+const cmdEl = document.getElementById("cmds");
+["R","L","=","F"].forEach(c=>{
+  const b = document.createElement("button"); b.innerHTML = icoon(c, 38) + `<span style="text-align:center">${CMD_TEKST[c]}</span>`;
+  b.onclick = ()=>{
+    if(bezig) return; terugStil();
+    if(progs[actief].length >= MAX){ melding(`Het programma is vol (${MAX} opdrachten).`, "fout"); return; }
+    progs[actief].push(c); tekenTijdlijn();
+  };
+  cmdEl.appendChild(b);
+});
+document.getElementById("weg").onclick = ()=>{ if(bezig) return; terugStil(); progs[actief].pop(); tekenTijdlijn(); };
+document.getElementById("wis").onclick = ()=>{ if(bezig) return; terugStil(); progs[actief] = []; tekenTijdlijn(); };
+document.getElementById("start").onclick = ()=> startRun();
+document.getElementById("tel").onclick = ()=> { if(bezig) return; if(klaar) terug(); if(!heeftProgramma()) return; stapTel(); };
+document.getElementById("terug").onclick = ()=> { stop(); terug(); };
+document.getElementById("tipknop").onclick = ()=>{ const t = document.getElementById("tip"); t.style.display = t.style.display === "none" ? "block" : "none"; };
+
+// ---------- uitvoeren ----------
+let robotsStaat = {};
+function terug(){
+  tel = 0; klaar = false;
+  robotsStaat = {}; robots.forEach(k=>{ robotsStaat[k] = {...start[k]}; hoek[k] = ANG[start[k].d]; });
+  tekenBord(); tekenTijdlijn(); knoppen();
+}
+function terugStil(){ if(tel>0 || klaar){ terug(); melding("Programma aangepast. Druk op Start om te testen."); } }
+function stop(){ if(timer){ clearTimeout(timer); timer = null; } bezig = false; knoppen(); }
+function knoppen(){
+  document.querySelectorAll(".cmds button, #weg, #wis, #start, #tel").forEach(b=> b.disabled = bezig);
+}
+function heeftProgramma(){
+  const leeg = robots.filter(k=> progs[k].length === 0);
+  if(leeg.length){ melding(leeg.length === robots.length ? "Maak eerst een programma." : `De ${KLEUR[leeg[0]].naam.toLowerCase()} heeft nog geen programma.`, "fout"); return false; }
+  return true;
+}
+function startRun(){
+  if(bezig) return; if(!heeftProgramma()) return;
+  terug(); bezig = true; knoppen(); melding("De robots rijden…");
+  const loop = ()=>{ const verder = stapTel(); if(verder && bezig){ timer = setTimeout(loop, VERTRAGING); } else { bezig = false; knoppen(); } };
+  timer = setTimeout(loop, 300);
+}
+function stapTel(){
+  const lengte = Math.max(...robots.map(k=>progs[k].length));
+  if(tel >= lengte){ return eind(); }
+  const t = tel, nieuw = {}, oud = {};
+  robots.forEach(k=> oud[k] = {...robotsStaat[k]});
+  for(const k of robots){
+    const s = robotsStaat[k], c = progs[k][t];
+    let n = {...s};
+    if(c === "R"){ n.d = ORD[(ORD.indexOf(s.d)+1)%4]; hoek[k] += 90; }
+    else if(c === "L"){ n.d = ORD[(ORD.indexOf(s.d)+3)%4]; hoek[k] -= 90; }
+    else if(c === "F"){
+      const [dr,dc] = DIRS[s.d]; n.r += dr; n.c += dc;
+      if(blok(n.r, n.c)){
+        tel = t+1; tekenTijdlijn();
+        const el = document.getElementById("robot"+k);
+        el.style.transform = `translate(${(s.c+dc*.3)*CEL+CEL/2}px, ${(s.r+dr*.3)*CEL+CEL/2}px) rotate(${hoek[k]}deg)`;
+        setTimeout(()=> boem(s.r+dr*.4, s.c+dc*.4), 250);
+        melding(`Bonk! De ${KLEUR[k].naam.toLowerCase()} rijdt op tel ${t+1} ${blokTekst(n.r,n.c)}. Pas het programma aan.`, "fout");
+        klaar = true; return false;
+      }
+    }
+    nieuw[k] = n;
+  }
+  tel = t+1;
+  robots.forEach(k=>{ robotsStaat[k] = nieuw[k]; zet(k); });
+  tekenTijdlijn();
+  if(robots.length === 2){
+    const [a,b] = robots, pa = nieuw[a], pb = nieuw[b];
+    const zelfde = pa.r===pb.r && pa.c===pb.c;
+    const ruil = !zelfde && pa.r===oud[b].r && pa.c===oud[b].c && pb.r===oud[a].r && pb.c===oud[a].c;
+    if(zelfde || ruil){
+      setTimeout(()=> boem(zelfde ? pa.r : (pa.r+pb.r)/2, zelfde ? pa.c : (pa.c+pb.c)/2), 300);
+      melding(`Botsing op tel ${tel}! ${zelfde ? "De robots willen naar hetzelfde vakje." : "De robots rijden door elkaar heen."} Laat er één wachten of uitwijken.`, "fout");
+      klaar = true; return false;
+    }
+  }
+  if(tel >= lengte) { setTimeout(eind, VERTRAGING*0.8); return false; }
+  melding(`Tel ${tel}`);
+  return true;
+}
+function blokTekst(r,c){ return (r<0||c<0||r>=kaart.length||c>=kaart[0].length) ? "van het bord af" : "tegen een muur"; }
+function eind(){
+  klaar = true; bezig = false; knoppen();
+  const mis = robots.filter(k=> robotsStaat[k].r !== vlag[k].r || robotsStaat[k].c !== vlag[k].c);
+  if(mis.length){
+    melding(mis.length === 2 ? "Klaar, maar geen van beide robots staat op zijn vlag." : `Klaar, maar de ${KLEUR[mis[0]].naam.toLowerCase()} staat niet op zijn vlag.`, "fout");
+    return false;
+  }
+  opgelost.add(lv.naam); try { localStorage.setItem("tweeRobots.klaar", JSON.stringify([...opgelost])); } catch(e) {}
+  tekenLevels();
+  const aantal = robots.reduce((s,k)=> s + progs[k].length, 0);
+  const laatste = lvIdx === LEVELS.length - 1;
+  melding(`Gelukt! ${robots.length === 2 ? "Beide robots staan op hun vlag" : "De robot staat op de vlag"} na ${tel} tellen (${aantal} opdrachten).${laatste ? " Je hebt de eindopdracht gehaald! 🎉" : ""}`, "goed",
+          laatste ? null : {tekst: "Volgend level ▶", doe: ()=> laad(lvIdx+1)});
+  return false;
+}
+
+laad(0);
+</script>
+</body>
+</html>
